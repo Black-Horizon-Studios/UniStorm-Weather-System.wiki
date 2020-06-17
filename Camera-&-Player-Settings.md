@@ -16,13 +16,23 @@ Controls whether or not UniStorm will get your player by name at runtime.  This 
 | Player Name | The name UniStorm will search for during runtime to assign as the player object to UniStorm. |
 | Camera Name | The name UniStorm will search for during runtime to assign as the camera object to UniStorm. |
 
+## Use Runtime Delay
 | Setting  | Description |
 | ------------- | ------------- |
 | Use Runtime Delay | Controls whether or not UniStorm will wait to initialize until the runtime player has been created and found. |
 
+## Player Transform
+| Setting  | Description |
+| ------------- | ------------- |
+| Player Transform | The parent transform your player uses. |
 
-Player Transform - The parent transform your player uses.
-Player Camera - The main camera your player uses.
-UniStorm Follows Player - Controls whether or not UniStorm will follow your player when using large or infinite terrains.
-Use UniStorm Menu - Controls whether UniStorm's UI menu is usable during runtime. This menu allows the ability to control UniStorm's time and weather via a slider and drop down UI. UniStorm’s Menu will be enabled on start. All weather types will automatically be displayed in the Weather Dropdown.
-UniStorm Menu Key - Controls which key will enable UniStorm's menu.
+## Player Camera
+| Setting  | Description |
+| ------------- | ------------- |
+| Player Camera | The main camera your player uses. |
+
+## Use UniStorm Menu
+| Setting  | Description |
+| ------------- | ------------- |
+| Use UniStorm Menu | Controls whether UniStorm's UI menu is usable during runtime. This menu allows the ability to control UniStorm's time and weather via a slider and drop down UI. UniStorm’s Menu will be enabled on start. All weather types will automatically be displayed in the Weather Dropdown. |
+| UniStorm Menu Key | Controls which key will enable UniStorm's menu. |
