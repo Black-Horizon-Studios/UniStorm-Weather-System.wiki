@@ -4,8 +4,6 @@ Cloud Profiles works by storing information in scriptable objects. These scripta
 (An example of the visual difference between two of the included cloud profiles.)
 ![https://i.imgur.com/QYLDcEV.png](https://i.imgur.com/QYLDcEV.png)
 
-Creating a custom Cloud Profile is simple and can be done with the following steps:
-
 ## Step 1 
 Create a New Cloud Profile
 ![https://i.imgur.com/afDGUBP.gif](https://i.imgur.com/afDGUBP.gif)
