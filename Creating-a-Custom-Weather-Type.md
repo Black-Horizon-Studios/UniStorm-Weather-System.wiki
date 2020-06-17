@@ -5,6 +5,8 @@ The modular weather system is split up into two categories, Precipitation weathe
 ## Step 1 
 To create a custom weather type, right click in the Project tab and go to Create>UniStorm>New Weather Type.
 
+![https://i.imgur.com/1G3mIRn.gif](https://i.imgur.com/1G3mIRn.gif)
+
 ## Step 2
 Name and edit your newly created weather type’s settings. The weather type’s name will be used for UniStorm’s UI, if it’s enabled. You will be able to apply particle effects, change the cloud cover, apply sounds, change the fog intensity, and much more. A weather type also has conditions for it to only generate in certain seasons or temperatures. If you use a condition, that condition will need to be met in order for UniStorm to properly generate it. If it’s not met, another weather type with the appropriate conditions will be generated in its place.
 
