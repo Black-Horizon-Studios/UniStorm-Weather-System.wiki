@@ -7,10 +7,12 @@ To change your material to a UniStorm Global Weather Shader, go to the material 
 
 ## Step 2 
 This will change your material to UniStorm Global Weather Shader. You will need to reapply some of the base textures as the names have switched, such as Occlusion and Bump Map. After you have reapplied your base textures, you will need to apply a snow texture and a snow bump texture. UniStorm has a snow texture and snow bump map that can be used, however, a custom ones can also be used instead.
+
 ![https://i.imgur.com/tWd1hOR.png](https://i.imgur.com/tWd1hOR.png)
 
 ## Step 3
 If you would like to add a detailed bump map, you can do so using the Detail Bump texture slot. This will provide additional bump detail to your material. The Detailed Intensity slider allows you to control how intense the Detail Bump is.
+
 ![https://i.imgur.com/7hAlzAF.png](https://i.imgur.com/7hAlzAF.png)
 
 ## Step 4 
