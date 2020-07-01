@@ -2,6 +2,8 @@
 UniStorm offers tons of useful API to make customizing and altering UniStorm easy. UniStorm’s API is accessible from 2 different scripts. Be sure to use the proper instance when accessing the API.
 Weather
 
+## Weather
+
 ### ChangeWeatherWithTransition
 Changes UniStorm's weather, regardless of conditions, with the transition speed to the weather type parameter.
 ```c#
