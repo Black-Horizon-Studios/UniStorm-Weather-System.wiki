@@ -24,3 +24,7 @@ Test the scene out to ensure everything is working correctly. "Connecting to Ser
 
 ## Step 6
 Refer to the setup within this scene for integrating UniStorm with custom character controllers and scenes. In order for everything to work correctly, a UniStormNetworkSync script is required to be on all players. A "Lobby" camera name is also needed so there's always at least 1 camera in the scene. However, this can be modified as needed. The UniStorm Photon Manager is responsible for spawning the UniStorm Network Player prefab. If you wish to spawn your own player, your player prefab must be located in a Resources folder. 
+
+**Note:** The Get Player at Runtime and Use Runtime Delay must be enabled in order for UniStorm to delay its initialization process until the player is spawned.
+
+![](https://i.imgur.com/lo10L6S.png)
