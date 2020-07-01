@@ -1,5 +1,5 @@
 # Setting up UniStorm with Photon PUN 2
-UniStorm version 4.2.1 brings included integration with PUN 2. This allows each player to have their own local system that is synced with the host's. This includes the syncing of weather, time, and date. If a host is disconnected, a new host is picked and the synchronization is continued with the new hosts to the existing clients. 
+UniStorm version 4.2.1 brings included integration with PUN 2. This works by having each player have their own UniStorm system that is run locally. The host syncs its weather, time, and date with all connected clients. If the host is disconnected, a new one is picked and the syncing process continues. Also, since each weather system is handled locally, each player can have their own quality settings. So for example, Player 1 can run UniStorm on Volumetric Ultra, where Player 2 uses Volumetric Low, and Player 3 uses 2D Medium.
 
 A demo scene is included that shows a working example of this. 
 
