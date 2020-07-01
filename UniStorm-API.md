@@ -14,6 +14,7 @@ UniStorm.UniStormManager.Instance.ChangeWeatherWithTransition(UniStorm.WeatherTy
 Changes UniStorm's weather instantly, regardless of conditions, to the weather type parameter.
 ```c#
 UniStorm.UniStormManager.Instance.ChangeWeatherInstantly(WeatherType weatherType);
+```
 
 ### RandomWeather
 Generates a random weather type, regardless of conditions, from UniStorm's All Weather Type list
