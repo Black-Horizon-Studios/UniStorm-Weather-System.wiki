@@ -5,7 +5,7 @@ UniStorm is the ultimate solution for AAA dynamic skies, weather, cloud shadows,
 UniStorm can be found on the [Asset Store](https://assetstore.unity.com/packages/tools/particles-effects/unistorm-volumetric-clouds-sky-modular-weather-and-cloud-shadows-2714?aid=1101l3nnr&_ga=2.2284599.625506427.1593370105-1354396661.1539483683).
 
 # UniStorm Table of Contents
-UniStorm's Editor is self-documented so everything is explained right from within the editor via Tool Tips. This wiki provides tutorials and UniStorm API references to help assist users using UniStorm.
+UniStorm's Editor is self-documented so everything is explained right from within the editor via Tool Tips. This wiki provides tutorials and UniStorm API references to help assist users using UniStorm. This is a work in progress while UniStorm's documentation is moved from the Google Doc to here.
 
 ### Tutorials
    * [Setting up a Player with UniStorm]
