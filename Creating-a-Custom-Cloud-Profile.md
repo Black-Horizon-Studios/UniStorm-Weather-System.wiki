@@ -6,6 +6,7 @@ Cloud Profiles works by storing information in scriptable objects. These scripta
 
 ## Step 1 
 Create a New Cloud Profile
+
 ![https://i.imgur.com/afDGUBP.gif](https://i.imgur.com/afDGUBP.gif)
 
 ## Step 2
@@ -13,4 +14,5 @@ Customize the settings as needed. The editor will have descriptions for each set
 
 ## Step 3 
 Apply your new Cloud Profile to the desired Weather Type.
+
 ![https://i.imgur.com/zxvp0VT.gif](https://i.imgur.com/zxvp0VT.gif)
