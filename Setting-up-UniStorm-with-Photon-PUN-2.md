@@ -4,6 +4,8 @@ UniStorm version 4.2.1 brings included integration with PUN 2. This allows each 
 ## Step 1
 First, you will need to make sure you have Photon PUN 2 imported into your projects.
 
+![](https://i.imgur.com/VkB90OJ.png)
+
 ## Step 2
 Make sure you have gone through the setup process of PUN 2 and its setup wizard so you can properly connect using their included network examples.
 
