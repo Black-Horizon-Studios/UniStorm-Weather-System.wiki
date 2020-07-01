@@ -1,8 +1,6 @@
 # Setting up UniStorm with Photon PUN 2
 UniStorm version 4.2.1 brings included integration with PUN 2. This allows each player to have their own local system that is synced with the host's. This includes the syncing of weather, time, and date. If a host is disconnected, a new host is picked and the synchronization is continued with the new hosts to the existing clients. A demo scene is included that shows a working example of this. 
 
-**Note: Ensure that you have PUN 2 imported in your projects before starting this tutorial.**
-
 ## Step 1
 First, you will need to make sure you have PUN 2 imported into your projects.
 
