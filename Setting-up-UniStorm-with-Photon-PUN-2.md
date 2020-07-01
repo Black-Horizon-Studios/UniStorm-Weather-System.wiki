@@ -10,10 +10,14 @@ First, you will need to make sure you have Photon PUN 2 imported into your proje
 Make sure you have gone through the setup process of PUN 2 and its setup wizard so you can properly connect using their included network examples.
 
 ## Step 3 
-Import the included UniStorm PUN 2 Integration UnityPackage file located under UniStorm>Network Integration>UnityPackages>UniStorm PUN 2 Integration.
+Import the included UniStorm PUN 2 Integration UnityPackage file located under UniStorm>Network Integration>UnityPackages>UniStorm PUN 2 Integration. Double click to begin the import process.
+
+![](https://i.imgur.com/JmdkHId.png)
 
 ## Step 4
-Open the UniStorm Network PUN 2 Example scene located under UniStorm>Network Integration>UniStorm PUN 2 Integration>Scene.
+Once the UniStorm PUN 2 Integration UnityPackage has been imported, open the UniStorm Network PUN 2 Example scene located under UniStorm>Network Integration>UniStorm PUN 2 Integration>Scene.
+
+![](https://i.imgur.com/IQe9Fqs.png)
 
 ## Step 5
 Test the scene out to ensure everything is working correctly. "Connecting to Server" should be displayed for a few seconds before a player is created along with a UniStorm Prefab. By default, the UniStorm Menu is enabled to control UniStorm's time of day and weather. This option will only work for the host player. To disable this feature, go to Camera & Player Settings tab within the UniStorm Network System prefab.
