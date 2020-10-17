@@ -4,12 +4,12 @@ Weather
 
 ### Table of Contents
    * [Weather API]
-    * [Time API]
-    * [Volume API]
-    * [Seasons API]
-    * [System API]
-    * [Events API]
-    * [Other API]
+   * [Time API]
+   * [Volume API]
+   * [Seasons API]
+   * [System API]
+   * [Events API]
+   * [Other API]
 
 [Other API]: https://github.com/Black-Horizon-Studios/UniStorm-Weather-System/wiki/UniStorm-API#other
 [Events API]: https://github.com/Black-Horizon-Studios/UniStorm-Weather-System/wiki/UniStorm-API#events
