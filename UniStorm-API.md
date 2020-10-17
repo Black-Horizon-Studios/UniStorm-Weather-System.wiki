@@ -4,7 +4,6 @@ Weather
 
 Table of Contents
     * [Weather API]
-[Weather API]: https://github.com/Black-Horizon-Studios/UniStorm-Weather-System/wiki/UniStorm-API#weather
     * [Time API]
 [Time API]: https://github.com/Black-Horizon-Studios/UniStorm-Weather-System/wiki/UniStorm-API#time
     * [Volume API]
@@ -17,6 +16,8 @@ Table of Contents
 [Events API]: https://github.com/Black-Horizon-Studios/UniStorm-Weather-System/wiki/UniStorm-API#events
     * [Other API]
 [Other API]: https://github.com/Black-Horizon-Studios/UniStorm-Weather-System/wiki/UniStorm-API#other
+
+[Weather API]: https://github.com/Black-Horizon-Studios/UniStorm-Weather-System/wiki/UniStorm-API#weather
 
 ## Weather
 
