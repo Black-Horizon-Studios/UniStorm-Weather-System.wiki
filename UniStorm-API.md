@@ -1,6 +1,5 @@
 # UniStorm API
 UniStorm offers tons of useful API to make customizing and altering UniStorm easy. UniStorm’s API is accessible from 2 different scripts. Be sure to use the proper instance when accessing the API.
-Weather
 
 ### Table of Contents
    * [Weather API]
