@@ -3,7 +3,7 @@ UniStorm offers tons of useful API to make customizing and altering UniStorm eas
 Weather
 
 ### Table of Contents
-    * [Weather API]
+   * [Weather API]
     * [Time API]
     * [Volume API]
     * [Seasons API]
