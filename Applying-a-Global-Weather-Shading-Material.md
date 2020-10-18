@@ -3,6 +3,8 @@ UniStorm's PBR Global Weather Shader allows objects to receive rain and snow sha
 
 **Note:** All objects that you want to be affected by UniStorm's weather shading will need to use the included UniStorm>Global Weather Shader>.
 
+![](https://i.imgur.com/QkAkC72.png)
+
 ## Step 1
 To change your material to a UniStorm Global Weather Shader, go to the material you would like to update. Select the material menu drop down and go to UniStorm>Global Weather Shader> and pick the shader that suits your needs.
 
