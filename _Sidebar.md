@@ -14,6 +14,13 @@
 
 ### UniStorm API
    * [UniStorm API]
+      * [Weather API]
+      * [Time API]
+      * [Volume API]
+      * [Seasons API]
+      * [System API]
+      * [Events API]
+      * [Other API]
 
 [Home]: https://github.com/Black-Horizon-Studios/UniStorm-Weather-System/wiki
 [Setting up a Player with UniStorm]: https://github.com/Black-Horizon-Studios/UniStorm-Weather-System/wiki/Setting-up-a-Player-with-UniStorm
@@ -24,3 +31,11 @@
 [Setting up UniStorm with Photon PUN 2]: https://github.com/Black-Horizon-Studios/UniStorm-Weather-System/wiki/Setting-up-UniStorm-with-Photon-PUN-2
 [UniStorm API]: https://github.com/Black-Horizon-Studios/UniStorm-Weather-System/wiki/UniStorm-API
 [Using the UniStorm Editor]: https://github.com/Black-Horizon-Studios/UniStorm-Weather-System/wiki/Using-the-UniStorm-Editor
+
+[Other API]: https://github.com/Black-Horizon-Studios/UniStorm-Weather-System/wiki/UniStorm-API#other
+[Events API]: https://github.com/Black-Horizon-Studios/UniStorm-Weather-System/wiki/UniStorm-API#events
+[Seasons API]: https://github.com/Black-Horizon-Studios/UniStorm-Weather-System/wiki/UniStorm-API#seasons
+[System API]: https://github.com/Black-Horizon-Studios/UniStorm-Weather-System/wiki/UniStorm-API#system
+[Volume API]: https://github.com/Black-Horizon-Studios/UniStorm-Weather-System/wiki/UniStorm-API#volume
+[Time API]: https://github.com/Black-Horizon-Studios/UniStorm-Weather-System/wiki/UniStorm-API#time
+[Weather API]: https://github.com/Black-Horizon-Studios/UniStorm-Weather-System/wiki/UniStorm-API#weather
