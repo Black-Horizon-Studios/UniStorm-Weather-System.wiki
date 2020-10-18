@@ -18,7 +18,7 @@ UniStorm's Editor is self-documented so everything is explained right from withi
 
 ### UniStorm API
    * [UniStorm API]
-* [Weather API]
+     * [Weather API]
      * [Time API]
      * [Volume API]
      * [Seasons API]
