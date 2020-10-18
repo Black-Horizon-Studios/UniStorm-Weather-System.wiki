@@ -19,12 +19,12 @@ UniStorm's Editor is self-documented so everything is explained right from withi
 ### UniStorm API
    * [UniStorm API]
 * [Weather API]
-      * [Time API]
-      * [Volume API]
-      * [Seasons API]
-      * [System API]
-      * [Events API]
-      * [Other API]
+     * [Time API]
+     * [Volume API]
+     * [Seasons API]
+     * [System API]
+     * [Events API]
+     * [Other API]
 
 [Setting up a Player with UniStorm]: https://github.com/Black-Horizon-Studios/UniStorm-Weather-System/wiki/Setting-up-a-Player-with-UniStorm
 [Applying a Global Weather Shading Material]: https://github.com/Black-Horizon-Studios/UniStorm-Weather-System/wiki/Applying-a-Global-Weather-Shading-Material
