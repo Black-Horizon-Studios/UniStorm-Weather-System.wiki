@@ -32,7 +32,7 @@
 [Importing and Exporting UniStorm Profiles]: https://github.com/Black-Horizon-Studios/UniStorm-Weather-System/wiki/Importing-and-Exporting-UniStorm-Profiles
 [Setting up UniStorm with Photon PUN 2]: https://github.com/Black-Horizon-Studios/UniStorm-Weather-System/wiki/Setting-up-UniStorm-with-Photon-PUN-2
 [UniStorm API]: https://github.com/Black-Horizon-Studios/UniStorm-Weather-System/wiki/UniStorm-API
-[Using the UniStorm Editor]: https://github.com/Black-Horizon-Studios/UniStorm-Weather-System/wiki/Using-the-UniStorm-Editor
+[The UniStorm Editor]: https://github.com/Black-Horizon-Studios/UniStorm-Weather-System/wiki/Using-the-UniStorm-Editor
 
 [Other API]: https://github.com/Black-Horizon-Studios/UniStorm-Weather-System/wiki/UniStorm-API#other
 [Events API]: https://github.com/Black-Horizon-Studios/UniStorm-Weather-System/wiki/UniStorm-API#events
