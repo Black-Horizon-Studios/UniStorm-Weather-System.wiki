@@ -9,6 +9,11 @@ UniStorm's Editor is categorized into 4 parts; Player & Camera, Time, Weather, a
 
 ![](https://i.imgur.com/URfUHwr.png)
 
+# Camera & Player Tab
+The Camera & Player tab is where you can set the player and camera UniStorm will use.
+
+![](https://i.imgur.com/Xhcg01y.png)
+
 # UniStorm Time Tab
 UniStorm's time system tracks minutes, hours, days, and years with accurate calculations of dates and days of the week.
 
