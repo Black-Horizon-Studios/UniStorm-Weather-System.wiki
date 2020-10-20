@@ -1,4 +1,4 @@
-# Adjusting UniStorm's Time
+# UniStorm Time Tab
 UniStorm's time system tracks minutes, hours, days, and years with accurate calculations of dates and days of the week.
 
 ## Disabling the Time
