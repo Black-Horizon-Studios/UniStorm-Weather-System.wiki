@@ -13,7 +13,7 @@ The Camera & Player tab is where you can set the player and camera UniStorm will
 ![](https://i.imgur.com/Xhcg01y.png)
 
 # UniStorm Time Tab
-UniStorm's time system tracks minutes, hours, days, and years with accurate calculations of dates and days of the week.
+UniStorm's time system tracks minutes, hours, days, and years with accurate calculations of dates and days of the week. It also has options to generate sounds and music for each time of day based on the audio clips set within the Time of Day Sound and Music lists.
 
 ![](https://i.imgur.com/MTouxDi.png)
 
