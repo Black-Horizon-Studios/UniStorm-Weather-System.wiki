@@ -42,7 +42,7 @@ UniStorm's Settings tab allows you to import and export UniStorm Profile objects
 
 ![](https://i.imgur.com/BB8xQW5.png)
 
-# Importing or Exporting a UniStorm Profile
+## Importing or Exporting a UniStorm Profile
 UniStorm Profile Management allows users to import the settings from the currently applied UniStorm Profile. This will overwrite all of your UniStorm color values as well as the Sun and Moon Intensity curves. Users can create as many UniStorm Profiles as needed. These can be useful for testing multiple kinds of lighting, colors, and settings without having to manually apply them with each UniStorm System.
 
 ## Importing a UniStorm Profile
