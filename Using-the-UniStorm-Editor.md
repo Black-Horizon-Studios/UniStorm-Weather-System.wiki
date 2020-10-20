@@ -28,3 +28,16 @@ If you want UniStorm to use the current time, according to the computer or devic
 ![](https://i.imgur.com/ztdh04t.png)
 
 # Weather Management Tab
+UniStorm's Weather Management tab holds all cloud, fog, and weather related settings.
+
+![](https://i.imgur.com/bovTAbL.png)
+
+# Celestial Settings Tab
+UniStorm's Weather Management tab holds all cloud, fog, and weather related settings.
+
+![](https://i.imgur.com/LIwg3gv.png)
+
+# Settings Tab
+UniStorm's Weather Management tab holds all cloud, fog, and weather related settings.
+
+![](https://i.imgur.com/BB8xQW5.png)
