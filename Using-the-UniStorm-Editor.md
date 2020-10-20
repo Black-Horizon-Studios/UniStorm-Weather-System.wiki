@@ -5,9 +5,7 @@ UniStorm's Editor is self-documented so everything is explained right from withi
 
 ![](https://i.imgur.com/AlUE1is.png)
 
-UniStorm's Editor is categorized into 4 parts; Player & Camera, Time, Weather, and Settings. Each of these categories has a description to briefly explain what settings they offer.
-
-![](https://i.imgur.com/URfUHwr.png)
+UniStorm's Editor is categorized into 4 tabs; Player & Camera, Time, Weather, and Settings. Each of these categories has a description to briefly explain what settings they offer. These will each explained in more detail below.
 
 # Camera & Player Tab
 The Camera & Player tab is where you can set the player and camera UniStorm will use.
