@@ -33,11 +33,11 @@ UniStorm's Weather Management tab holds all cloud, fog, and weather related sett
 ![](https://i.imgur.com/bovTAbL.png)
 
 # Celestial Settings Tab
-UniStorm's Weather Management tab holds all cloud, fog, and weather related settings.
+UniStorm's Celestial Settings tab holds all settings related to the Sun, Moon, and Atmosphere.
 
 ![](https://i.imgur.com/LIwg3gv.png)
 
 # Settings Tab
-UniStorm's Weather Management tab holds all cloud, fog, and weather related settings.
+UniStorm's Settings tab allows you to import and export UniStorm Profile objects as well as control the Platform Type presets.
 
 ![](https://i.imgur.com/BB8xQW5.png)
