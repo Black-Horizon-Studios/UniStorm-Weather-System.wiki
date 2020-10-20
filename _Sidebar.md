@@ -3,9 +3,11 @@
 ### Home
 * [Home]
 
+### UniStorm Editor
+   * [The UniStorm Editor]
+
 ### Tutorials
    * [Setting up a Player with UniStorm]
-   * [Using the UniStorm Editor]
    * [Applying a Global Weather Shading Material]
    * [Creating a Custom Cloud Profile]
    * [Creating a Custom Weather Type]
