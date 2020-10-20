@@ -38,7 +38,7 @@ UniStorm's Weather Management tab holds all cloud, fog, and weather related sett
 ![](https://i.imgur.com/bovTAbL.png)
 
 ## Adjusting a Color Gradient
-UniStorm uses Gradients to control a setting's color for each time of day. Each of the elements below controls the color for each time of day. The color can be changed by clicking the colored rectangle to the right of this setting that says Color.
+UniStorm uses Gradients to control a setting's color for each time of day. Each of the elements below controls the color for each time of day. The color can be changed by selecting the element you want to change and clicking colored rectangle to the right of this setting that says Color.
 
 ![](https://i.imgur.com/TXPGjBi.png)
 
