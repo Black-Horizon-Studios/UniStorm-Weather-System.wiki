@@ -10,6 +10,11 @@ UniStorm's Editor is categorized into 4 tabs; Player & Camera, Time, Weather, an
 # Camera & Player Settings Tab
 The Camera & Player tab is where you can set the player and camera UniStorm will use.
 
+## Setting up a Player with UniStorm
+If you haven't already done so, you can add a UniStorm system to your scene by going to Window>UniStorm and select your preferred version of UniStorm (at the top of Unity). Your default choices are Desktop, VR, and Mobile. This will add a UniStorm System prefab to your scene, which is the same system from the demo scenes. It has 25 weather types each with their own unique particle effects, sounds, and/or settings. Once this is created, you will need to add your player to the system. If needed, please refer to the video below for a tutorial on setting up your player. It only takes a few seconds to do.
+
+<a href="https://www.youtube.com/watch?v=NPM2J01ca2o" rel="some text">![Foo](https://i.imgur.com/77qVDU2.png)</a>
+
 ![](https://i.imgur.com/Xhcg01y.png)
 
 # UniStorm Time Management Tab
