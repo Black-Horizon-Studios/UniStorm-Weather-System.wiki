@@ -7,12 +7,12 @@ UniStorm's Editor is self-documented so everything is explained right from withi
 
 UniStorm's Editor is categorized into 4 tabs; Player & Camera, Time, Weather, and Settings. Each of these categories has a description to briefly explain what settings they offer. These will each explained in more detail below.
 
-# Camera & Player Tab
+# Camera & Player Settings Tab
 The Camera & Player tab is where you can set the player and camera UniStorm will use.
 
 ![](https://i.imgur.com/Xhcg01y.png)
 
-# UniStorm Time Tab
+# UniStorm Time Management Tab
 UniStorm's time system tracks minutes, hours, days, and years with accurate calculations of dates and days of the week. It also has options to generate sounds and music for each time of day based on the audio clips set within the Time of Day Sound and Music lists.
 
 ![](https://i.imgur.com/MTouxDi.png)
@@ -26,3 +26,5 @@ If you want the time to remain static and never change, you can set the Time Flo
 If you want UniStorm to use the current time, according to the computer or device, you can enable Use Real-World Time. This will also make UniStorm use the current date. Weather generation, if enabled, will be calculated as normal using the Precipitation Odds setting located within the Weather tab.
 
 ![](https://i.imgur.com/ztdh04t.png)
+
+# Weather Management Tab
