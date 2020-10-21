@@ -13,6 +13,7 @@ UniStorm's Editor is categorized into 5 tabs; Player & Camera, Time, Weather, Ce
 If you are not familiar with Animation Curves or Gradient Colors, please refer to these guides for help as UniStorm uses both of these.
 
 [Adjusting Gradient Colors](https://github.com/Black-Horizon-Studios/UniStorm-Weather-System/wiki/Adjusting-a-Gradient-Color#adjusting-a-gradient-color)
+
 [Adjusting a Curve](https://github.com/Black-Horizon-Studios/UniStorm-Weather-System/wiki/Adjusting-a-Gradient-Color#adjusting-a-curve)
 
 # Camera & Player Settings Tab
