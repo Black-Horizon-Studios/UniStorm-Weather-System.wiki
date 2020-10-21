@@ -9,23 +9,6 @@ UniStorm's Editor is self-documented so everything is explained right from withi
 
 UniStorm's Editor is categorized into 5 tabs; Player & Camera, Time, Weather, Celestial, and Settings. Each of these categories has a description to briefly explain what settings they offer. Below you will find guides that cover some of these feature more in-depth. 
 
-## Adjusting a Color Gradient
-UniStorm uses Gradients to control a setting's color for each time of day. Each of the elements below controls the color for each time of day. The color can be changed by selecting the element you want to change and clicking colored rectangle to the right of this setting that says Color.
-
-![](https://i.imgur.com/TXPGjBi.png)
-
-These elements control the color for day. 
-
-![](https://i.imgur.com/oX6PZQX.png)
-
-These control elements control the color for evening. 
-
-![](https://i.imgur.com/bMfINWh.png)
-
-These control elements control the color for night. 
-
-![](https://i.imgur.com/KOEBgyk.png)
-
 # Camera & Player Settings Tab
 The Camera & Player tab is where you can set the player and camera UniStorm will use.
 
