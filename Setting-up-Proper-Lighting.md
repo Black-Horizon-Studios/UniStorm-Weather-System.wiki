@@ -13,7 +13,7 @@ Below you can see the differences between Linear and Gamma Color Space. Linear o
 The same concept applies to everything UniStorm lights, including the clouds. The screenshots below are both using the exact same settings, but different Color Spaces.
 
 ## Linear
-<img src="https://i.imgur.com/JeIGN5B.png" alt="drawing" width="500"/>
+<img src="https://i.imgur.com/JeIGN5B.png" alt="drawing" width="700"/>
 
 ## Gamma
-<img src="https://i.imgur.com/IY4FQwt.png" alt="drawing" width="500"/>
+<img src="https://i.imgur.com/IY4FQwt.png" alt="drawing" width="700"/>
