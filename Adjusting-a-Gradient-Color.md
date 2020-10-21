@@ -5,7 +5,7 @@ What a gradient color looks like from the UniStorm Editor.
 
 ![](https://i.imgur.com/bPQENwQ.png)
 
-What a gradient color looks like after being selected.
+What a gradient color looks like after being selected. The color can be changed by selecting the element you want to change and clicking colored rectangle to the right of this setting that says Color.
 
 ![](https://i.imgur.com/TXPGjBi.png)
 
