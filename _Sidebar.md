@@ -7,6 +7,7 @@
    * [The UniStorm Editor]
 
 ### Tutorials
+   * [Setting up Proper Lighting]
    * [Setting up a Player with UniStorm]
    * [Applying a Global Weather Shading Material]
    * [Creating a Custom Cloud Profile]
@@ -33,6 +34,7 @@
 [Setting up UniStorm with Photon PUN 2]: https://github.com/Black-Horizon-Studios/UniStorm-Weather-System/wiki/Setting-up-UniStorm-with-Photon-PUN-2
 [UniStorm API]: https://github.com/Black-Horizon-Studios/UniStorm-Weather-System/wiki/UniStorm-API
 [The UniStorm Editor]: https://github.com/Black-Horizon-Studios/UniStorm-Weather-System/wiki/The-UniStorm-Editor
+[Setting up a Player with UniStorm]: https://github.com/Black-Horizon-Studios/UniStorm-Weather-System/wiki/Setting-up-Proper-Lighting#setting-up-proper-lighting
 
 [Other API]: https://github.com/Black-Horizon-Studios/UniStorm-Weather-System/wiki/UniStorm-API#other
 [Events API]: https://github.com/Black-Horizon-Studios/UniStorm-Weather-System/wiki/UniStorm-API#events
