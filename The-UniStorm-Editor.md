@@ -70,6 +70,17 @@ UniStorm's cloud shadows match the current cloud cover and cloud formations for 
 
 <img src="https://i.imgur.com/siCPTNA.png" alt="drawing" width="500"/>
 
+### Volumetric Clouds
+![](https://i.imgur.com/twFAkuu.png)
+
+### 2D Clouds
+![](https://i.imgur.com/Z7tJXi3.png)
+
+## Switching Between Volumetric and 2D Clouds
+UniStorm has two cloud types, volumetric and 2D. These can be changed within the UniStorm Editor under the Weather tab within the Cloud Settings. Volumetric clouds look better and more realistic, but use more performance. 2D clouds use less performance, but don't look as realistic. You can use whichever suits your project's needs.
+
+![](https://i.imgur.com/oCiOgY6.png)
+
 # Celestial Settings Tab
 UniStorm's Celestial Settings tab holds all settings related to the Sun, Moon, and Atmosphere.
 
