@@ -11,8 +11,7 @@ UniStorm's Editor is categorized into 5 tabs; Player & Camera, Time, Weather, Ce
 Before you start diving into all of the settings and color options, it is highly recommended that you use Linear Color Space. This allows for the most accurate lighting and shading. When switching between Linear and Gamma Color, your lighting intensities and colors may need to be adjusted so it's important to know which Color Space you will be using before you spend too much time adjusting settings. Unity explains this well on their docs here: [https://docs.unity3d.com/Manual/LinearRendering-LinearOrGammaWorkflow.html](https://docs.unity3d.com/Manual/LinearRendering-LinearOrGammaWorkflow.html)
 
 ![https://i.imgur.com/bVfzBOE.jpg](https://i.imgur.com/bVfzBOE.jpg)
-
-####### Infinite 3D Head Scan by Lee Perry-Smith, licensed under a Creative Commons Attribution 3.0 Unported License (available from www.ir-ltd.net)
+###### Infinite 3D Head Scan by Lee Perry-Smith, licensed under a Creative Commons Attribution 3.0 Unported License (available from www.ir-ltd.net)
 
 ## Adjusting a Color Gradient
 UniStorm uses Gradients to control a setting's color for each time of day. Each of the elements below controls the color for each time of day. The color can be changed by selecting the element you want to change and clicking colored rectangle to the right of this setting that says Color.
