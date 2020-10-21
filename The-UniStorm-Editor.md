@@ -71,6 +71,18 @@ UniStorm's Celestial Settings tab holds all settings related to the Sun, Moon, a
 
 ![](https://i.imgur.com/LIwg3gv.png)
 
+## Adjusting the Direction of Sunrises and Sunsets
+To change the direction of UniStorm's sunrises and sunsets, adjust the Sun Revolution setting that is located within the Celestial tab under the Sun Settings. The value of this slider goes from -180 to 180 representing the degrees the sun will rise and set. By default, this value is set to 0. The Sun Revolution also affects the direction of moon, but in the opposite direction.
+
+![](https://i.imgur.com/aoFZcFv.png)
+
+## Creating Custom Moon Phases
+To create custom moon phases, go to the Moon Settings tab located under the Celestial tab. Here you will find a list with the default moon phases.
+
+![](https://i.imgur.com/s9kJ1nn.png)
+
+All you have to do is apply a texture to each of the moon phase texture slots. If your custom moon phase has less than the default value of 8, you can press the - button to make the list smaller. If your custom moon phase has more than 8 textures, you can press the + button to make the list bigger. Each moon phase texture slot also has a Light Intensity setting that controls a modifier for UniStorm's moonlight intensity. This allows you the option to have brighter full moons and darker new moons, if desired. 
+
 # Settings Tab
 UniStorm's Settings tab allows you to import and export UniStorm Profile objects as well as control the Platform Type presets.
 
