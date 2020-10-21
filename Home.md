@@ -7,9 +7,18 @@ UniStorm can be found on the [Asset Store](https://assetstore.unity.com/packages
 # UniStorm Table of Contents
 UniStorm's Editor is self-documented so everything is explained right from within the editor via Tool Tips. This wiki provides tutorials and UniStorm API references to help assist users using UniStorm. This is a work in progress while UniStorm's documentation is moved from the Google Doc to here.
 
+### UniStorm Editor
+   * [The UniStorm Editor]
+      * [Camera & Player Settings]
+      * [Time Settings]
+      * [Weather Settings]
+      * [Celestial Settings]
+      * [Importing & Exporting Settings]
+
 ### Tutorials
+   * [Setting up Proper Lighting]
    * [Setting up a Player with UniStorm]
-   * [Using the UniStorm Editor]
+   * [Adjusting a Gradient Color]
    * [Applying a Global Weather Shading Material]
    * [Creating a Custom Cloud Profile]
    * [Creating a Custom Weather Type]
@@ -18,14 +27,15 @@ UniStorm's Editor is self-documented so everything is explained right from withi
 
 ### UniStorm API
    * [UniStorm API]
-     * [Weather API]
-     * [Time API]
-     * [Volume API]
-     * [Seasons API]
-     * [System API]
-     * [Events API]
-     * [Other API]
+      * [Weather API]
+      * [Time API]
+      * [Volume API]
+      * [Seasons API]
+      * [System API]
+      * [Events API]
+      * [Other API]
 
+[Home]: https://github.com/Black-Horizon-Studios/UniStorm-Weather-System/wiki
 [Setting up a Player with UniStorm]: https://github.com/Black-Horizon-Studios/UniStorm-Weather-System/wiki/Setting-up-a-Player-with-UniStorm
 [Applying a Global Weather Shading Material]: https://github.com/Black-Horizon-Studios/UniStorm-Weather-System/wiki/Applying-a-Global-Weather-Shading-Material
 [Creating a Custom Cloud Profile]: https://github.com/Black-Horizon-Studios/UniStorm-Weather-System/wiki/Creating-a-Custom-Cloud-Profile
@@ -33,7 +43,10 @@ UniStorm's Editor is self-documented so everything is explained right from withi
 [Importing and Exporting UniStorm Profiles]: https://github.com/Black-Horizon-Studios/UniStorm-Weather-System/wiki/Importing-and-Exporting-UniStorm-Profiles
 [Setting up UniStorm with Photon PUN 2]: https://github.com/Black-Horizon-Studios/UniStorm-Weather-System/wiki/Setting-up-UniStorm-with-Photon-PUN-2
 [UniStorm API]: https://github.com/Black-Horizon-Studios/UniStorm-Weather-System/wiki/UniStorm-API
-[Using the UniStorm Editor]: https://github.com/Black-Horizon-Studios/UniStorm-Weather-System/wiki/Using-the-UniStorm-Editor
+[The UniStorm Editor]: https://github.com/Black-Horizon-Studios/UniStorm-Weather-System/wiki/The-UniStorm-Editor
+[Setting up a Player with UniStorm]: https://github.com/Black-Horizon-Studios/UniStorm-Weather-System/wiki/Setting-up-Proper-Lighting#setting-up-proper-lighting
+[Setting up Proper Lighting]: https://github.com/Black-Horizon-Studios/UniStorm-Weather-System/wiki/Setting-up-Proper-Lighting#setting-up-proper-lighting
+[Adjusting a Gradient Color]: https://github.com/Black-Horizon-Studios/UniStorm-Weather-System/wiki/Adjusting-a-Gradient-Color#adjusting-a-gradient-color
 
 [Other API]: https://github.com/Black-Horizon-Studios/UniStorm-Weather-System/wiki/UniStorm-API#other
 [Events API]: https://github.com/Black-Horizon-Studios/UniStorm-Weather-System/wiki/UniStorm-API#events
@@ -42,3 +55,9 @@ UniStorm's Editor is self-documented so everything is explained right from withi
 [Volume API]: https://github.com/Black-Horizon-Studios/UniStorm-Weather-System/wiki/UniStorm-API#volume
 [Time API]: https://github.com/Black-Horizon-Studios/UniStorm-Weather-System/wiki/UniStorm-API#time
 [Weather API]: https://github.com/Black-Horizon-Studios/UniStorm-Weather-System/wiki/UniStorm-API#weather
+
+[Camera & Player Settings]: https://github.com/Black-Horizon-Studios/UniStorm-Weather-System/wiki/The-UniStorm-Editor#camera--player-settings-tab
+[Time Settings]: https://github.com/Black-Horizon-Studios/UniStorm-Weather-System/wiki/The-UniStorm-Editor#unistorm-time-management-tab
+[Weather Settings]: https://github.com/Black-Horizon-Studios/UniStorm-Weather-System/wiki/The-UniStorm-Editor#weather-management-tab
+[Celestial Settings]: https://github.com/Black-Horizon-Studios/UniStorm-Weather-System/wiki/The-UniStorm-Editor#celestial-settings-tab
+[Importing & Exporting Settings]: https://github.com/Black-Horizon-Studios/UniStorm-Weather-System/wiki/The-UniStorm-Editor#settings-tab
