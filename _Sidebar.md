@@ -15,6 +15,7 @@
    * [Setting up Proper Lighting]
    * [Setting up a Player with UniStorm]
    * [Adjusting a Gradient Color]
+   * [Adjusting a Curve]
    * [Applying a Global Weather Shading Material]
    * [Creating a Custom Cloud Profile]
    * [Creating a Custom Weather Type]
@@ -43,6 +44,7 @@
 [Setting up a Player with UniStorm]: https://github.com/Black-Horizon-Studios/UniStorm-Weather-System/wiki/Setting-up-Proper-Lighting#setting-up-proper-lighting
 [Setting up Proper Lighting]: https://github.com/Black-Horizon-Studios/UniStorm-Weather-System/wiki/Setting-up-Proper-Lighting#setting-up-proper-lighting
 [Adjusting a Gradient Color]: https://github.com/Black-Horizon-Studios/UniStorm-Weather-System/wiki/Adjusting-a-Gradient-Color#adjusting-a-gradient-color
+[Adjusting a Curve]: https://github.com/Black-Horizon-Studios/UniStorm-Weather-System/wiki/Adjusting-a-Curve#adjusting-a-curve
 
 [Other API]: https://github.com/Black-Horizon-Studios/UniStorm-Weather-System/wiki/UniStorm-API#other
 [Events API]: https://github.com/Black-Horizon-Studios/UniStorm-Weather-System/wiki/UniStorm-API#events
