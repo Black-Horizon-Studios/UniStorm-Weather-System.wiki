@@ -7,7 +7,7 @@ UniStorm's Editor is self-documented so everything is explained right from withi
 
 ![](https://i.imgur.com/AlUE1is.png)
 
-UniStorm's Editor is categorized into 5 tabs; Player & Camera, Time, Weather, Celestial, and Settings. Each of these categories has a description to briefly explain what settings they offer. These will each explained in more detail below.
+UniStorm's Editor is categorized into 5 tabs; Player & Camera, Time, Weather, Celestial, and Settings. Each of these categories has a description to briefly explain what settings they offer. Below you will find guides that cover some of these feature more in-depth. 
 
 ## Proper Lighting
 Before you start diving into all of the settings and color options UniStorm has to offer, it is highly recommended that you use Linear Color Space. This allows for the most accurate lighting and shading. When switching between Linear and Gamma Color, your lighting intensities and colors may need to be adjusted so it's important to know which Color Space you will be using before you spend too much time adjusting UniStorm's settings. Unity explains this well on their docs here: [https://docs.unity3d.com/Manual/LinearRendering-LinearOrGammaWorkflow.html](https://docs.unity3d.com/Manual/LinearRendering-LinearOrGammaWorkflow.html)
