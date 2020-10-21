@@ -68,7 +68,7 @@ UniStorm's cloud shadows match the current cloud cover and cloud formations for 
 
 ![](https://i.imgur.com/zUMeEU9.png)
 
-<img src="https://i.imgur.com/siCPTNA.png" alt="drawing" width="550"/>
+<img src="https://i.imgur.com/siCPTNA.png" alt="drawing" width="500"/>
 
 # Celestial Settings Tab
 UniStorm's Celestial Settings tab holds all settings related to the Sun, Moon, and Atmosphere.
