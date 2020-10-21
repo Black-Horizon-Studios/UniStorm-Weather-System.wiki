@@ -5,6 +5,7 @@
 
 ### UniStorm Editor
    * [The UniStorm Editor]
+      * [Camera & Player]
 
 ### Tutorials
    * [Setting up Proper Lighting]
@@ -46,3 +47,5 @@
 [Volume API]: https://github.com/Black-Horizon-Studios/UniStorm-Weather-System/wiki/UniStorm-API#volume
 [Time API]: https://github.com/Black-Horizon-Studios/UniStorm-Weather-System/wiki/UniStorm-API#time
 [Weather API]: https://github.com/Black-Horizon-Studios/UniStorm-Weather-System/wiki/UniStorm-API#weather
+
+[Camera & Player]: https://github.com/Black-Horizon-Studios/UniStorm-Weather-System/wiki/The-UniStorm-Editor#camera--player-settings-tab
