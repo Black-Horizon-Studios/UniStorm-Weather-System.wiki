@@ -2,9 +2,11 @@
 UniStorm uses Gradients to control a setting's color for each time of day. Each of the elements below controls the color for each time of day. The color can be changed by selecting the element you want to change and clicking colored rectangle to the right of this setting that says Color.
 
 What a gradient color looks like from the UniStorm Editor.
+
 ![](https://i.imgur.com/bPQENwQ.png)
 
 What a gradient color looks like after being selected.
+
 ![](https://i.imgur.com/TXPGjBi.png)
 
 These elements control the color for day. 
