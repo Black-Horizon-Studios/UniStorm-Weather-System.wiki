@@ -5,7 +5,11 @@
 
 ### UniStorm Editor
    * [The UniStorm Editor]
-      * [Camera & Player]
+      * [Camera & Player Settings]
+      * [Time Settings]
+      * [Weather Settings]
+      * [Celestial Settings]
+      * [Import & Export Settings]
 
 ### Tutorials
    * [Setting up Proper Lighting]
@@ -49,3 +53,7 @@
 [Weather API]: https://github.com/Black-Horizon-Studios/UniStorm-Weather-System/wiki/UniStorm-API#weather
 
 [Camera & Player]: https://github.com/Black-Horizon-Studios/UniStorm-Weather-System/wiki/The-UniStorm-Editor#camera--player-settings-tab
+[Time Settings]: https://github.com/Black-Horizon-Studios/UniStorm-Weather-System/wiki/The-UniStorm-Editor#unistorm-time-management-tab
+[Weather Settings]: https://github.com/Black-Horizon-Studios/UniStorm-Weather-System/wiki/The-UniStorm-Editor#weather-management-tab
+[Celestial Settings]: https://github.com/Black-Horizon-Studios/UniStorm-Weather-System/wiki/The-UniStorm-Editor#celestial-settings-tab
+[Importing & Exporting Settings]: https://github.com/Black-Horizon-Studios/UniStorm-Weather-System/wiki/The-UniStorm-Editor#settings-tab
