@@ -35,6 +35,7 @@
 [UniStorm API]: https://github.com/Black-Horizon-Studios/UniStorm-Weather-System/wiki/UniStorm-API
 [The UniStorm Editor]: https://github.com/Black-Horizon-Studios/UniStorm-Weather-System/wiki/The-UniStorm-Editor
 [Setting up a Player with UniStorm]: https://github.com/Black-Horizon-Studios/UniStorm-Weather-System/wiki/Setting-up-Proper-Lighting#setting-up-proper-lighting
+[Setting up Proper Lighting]: https://github.com/Black-Horizon-Studios/UniStorm-Weather-System/wiki/Setting-up-Proper-Lighting#setting-up-proper-lighting
 
 [Other API]: https://github.com/Black-Horizon-Studios/UniStorm-Weather-System/wiki/UniStorm-API#other
 [Events API]: https://github.com/Black-Horizon-Studios/UniStorm-Weather-System/wiki/UniStorm-API#events
