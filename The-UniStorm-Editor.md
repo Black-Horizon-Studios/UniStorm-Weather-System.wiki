@@ -16,6 +16,8 @@ Linear Color Space can be enabled by going to Edit>Project Settings>Player>Other
 
 ![](https://i.imgur.com/HTYYAUZ.png)
 
+Below you can see the differences between Linear and Gamma Color Space. Linear offers better light fall-off and can handle brightness better without being too bright or washed out.
+
 ![https://i.imgur.com/bVfzBOE.jpg](https://i.imgur.com/bVfzBOE.jpg)
 ###### Infinite 3D Head Scan by Lee Perry-Smith, licensed under a Creative Commons Attribution 3.0 Unported License (available from www.ir-ltd.net)
 
