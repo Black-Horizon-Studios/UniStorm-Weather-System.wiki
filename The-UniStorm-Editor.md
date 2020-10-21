@@ -75,11 +75,11 @@ UniStorm has two cloud types, volumetric and 2D. These can be changed within the
 
 ![](https://i.imgur.com/oCiOgY6.png)
 
-### Volumetric Clouds
-![](https://i.imgur.com/twFAkuu.png)
-
 ### 2D Clouds
 ![](https://i.imgur.com/Z7tJXi3.png)
+
+### Volumetric Clouds
+![](https://i.imgur.com/twFAkuu.png)
 
 # Celestial Settings Tab
 UniStorm's Celestial Settings tab holds all settings related to the Sun, Moon, and Atmosphere.
