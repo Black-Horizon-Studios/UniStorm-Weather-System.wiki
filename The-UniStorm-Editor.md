@@ -28,7 +28,7 @@ These control elements control the color for evening.
 
 ![](https://i.imgur.com/bMfINWh.png)
 
-These control elements control the color for day. 
+These control elements control the color for night. 
 
 ![](https://i.imgur.com/KOEBgyk.png)
 
