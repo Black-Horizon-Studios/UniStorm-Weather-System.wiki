@@ -42,8 +42,7 @@ If you haven't already done so, you can add a UniStorm system to your scene by g
 
 <a href="https://www.youtube.com/watch?v=NPM2J01ca2o" rel="some text">![Foo](https://i.imgur.com/77qVDU2.png)</a>
 
-## Proper Lighting
-If you haven't already done so, it is recommended that you set your Color Space to Linear as explained here: [https://github.com/Black-Horizon-Studios/UniStorm-Weather-System/wiki/The-UniStorm-Editor#proper-lighting](https://github.com/Black-Horizon-Studios/UniStorm-Weather-System/wiki/The-UniStorm-Editor#proper-lighting)
+**Note:** If you haven't already done so, it is recommended that you set your Color Space to Linear as explained here: [https://github.com/Black-Horizon-Studios/UniStorm-Weather-System/wiki/The-UniStorm-Editor#proper-lighting](https://github.com/Black-Horizon-Studios/UniStorm-Weather-System/wiki/The-UniStorm-Editor#proper-lighting)
 
 # UniStorm Time Management Tab
 UniStorm's time system tracks minutes, hours, days, and years with accurate calculations of dates and days of the week. It also has options to generate sounds and music for each time of day based on the audio clips set within the Time of Day Sound and Music lists.
