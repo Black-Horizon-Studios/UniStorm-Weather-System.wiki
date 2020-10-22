@@ -1,7 +1,7 @@
 # UniStorm API
 UniStorm offers tons of useful API to make customizing and altering UniStorm easy. UniStorm’s API is accessible from 2 different scripts. Be sure to use the proper instance when accessing the API.
 
-In order to access UniStorm programmatically, you will need to include the following namespace at the top of your script.
+If you would like to include the UniStorm namespace, so you don't have to reference the manager with _**UniStorm**_.UniStormManager, you will need to include the following namespace at the top of your script.
 Changes UniStorm's weather, regardless of conditions, with the transition speed to the weather type parameter.
 ```c#
 using UniStorm;
