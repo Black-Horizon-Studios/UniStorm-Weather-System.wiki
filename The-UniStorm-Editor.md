@@ -49,7 +49,9 @@ UniStorm's Weather Management tab holds all cloud, fog, and weather related sett
 ![](https://i.imgur.com/bovTAbL.png)
 
 ## Cloud Shadows
-UniStorm's cloud shadows match the current cloud cover and cloud formations for added realism and visual quality. This works with a screen space image effect that is applied automatically to your UniStorm camera. It can be enabled by setting the Cloud Shadows to Enabled. When Cloud Shadows are enabled, an additional option will open allowing you to control the resolution the cloud shadows image effect will use. **Note:** Some water shaders may conflict with UniStorm cloud shadows. If you notice the water doesn't look right with UniStorm, the Cloud Shadow feature will most likely need to be disabled.
+UniStorm's cloud shadows match the current cloud cover and cloud formations for added realism and visual quality. This works with a screen space image effect that is applied automatically to your UniStorm camera. It can be enabled by setting the Cloud Shadows to Enabled. When Cloud Shadows are enabled, an additional option will open allowing you to control the resolution the cloud shadows image effect will use. 
+
+**Note:** Some water shaders may conflict with UniStorm cloud shadows. If you notice the water doesn't look right with UniStorm, the Cloud Shadow feature will most likely need to be disabled.
 
 ![](https://i.imgur.com/zUMeEU9.png)
 
