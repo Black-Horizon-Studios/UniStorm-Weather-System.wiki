@@ -177,10 +177,10 @@ UniStorm.UniStormSystem.CurrentSeasonEnum currentSeason = UniStorm.UniStormSyste
 &emsp;
 
 ## System
-### ChangePlayerComponents
-Change the player transform and player camera to UniStorm, if they need to be changed or updated.
+### ChangeCameraSource
+Changes the player camera and player transform UniStorm uses. This is useful if you need to change or update your player's camera.
 ```c#
-UniStorm.UniStormManager.Instance.ChangePlayerComponents(Transform PlayerTransform, Camera CameraSource);
+UniStorm.UniStormManager.Instance.ChangeCameraSource(Transform PlayerTransform, Camera CameraSource);
 ```
 
 ***
