@@ -13,6 +13,8 @@ Press the “Import Profile” button to import the settings from the UniStorm P
 
 ## Exporting a UniStorm Profile
 ### Step 1 
-Go to the Settings tab within the UniStorm Editor. Here, you will see a button called “Export Profile”. Press this button to export your current UniStorm settings to an asset file. This will open up a save menu for you to pick a location to save your UniStorm Profile. After pressing the “Save” button, your UniStorm settings will be saved to an asset file that UniStorm will see as a UniStorm Profile. You can use this UniStorm Profile to import settings to another UniStorm system, if desired. **Note:** You can adjust your setting within the UniStorm Editor then export a UniStorm Profile during runtime. This allows you to have a live preview of your changes made to UniStorm that you can save.
+Go to the Settings tab within the UniStorm Editor. Here, you will see a button called “Export Profile”. Press this button to export your current UniStorm settings to an asset file. This will open up a save menu for you to pick a location to save your UniStorm Profile. After pressing the “Save” button, your UniStorm settings will be saved to an asset file that UniStorm will see as a UniStorm Profile. You can use this UniStorm Profile to import settings to another UniStorm system, if desired. 
+
+**Note:** You can adjust your setting within the UniStorm Editor then export a UniStorm Profile during runtime. This allows you to have a live preview of your changes made to UniStorm that you can save.
 
 ![https://i.imgur.com/JZ3HObG.png](https://i.imgur.com/JZ3HObG.png)
