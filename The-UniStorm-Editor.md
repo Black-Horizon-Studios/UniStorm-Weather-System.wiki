@@ -1,5 +1,3 @@
-**UniStorm's documentation is being transferred from Google Docs to here, on GitHub. This transition shouldn't take more than a couple of days so the documentation and guides may not be fully up to date. This will allow much more organized documentation and tutorials.**
-
 # The UniStorm Editor
 UniStorm's Editor is self-documented so everything is explained right from within the editor via tooltips. Tooltips can become visible by hovering over the desired setting as demonstrated below. 
 
