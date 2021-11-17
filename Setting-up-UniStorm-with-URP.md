@@ -11,6 +11,6 @@ Find the UnityPackage located under UniStorm Weather System>URP Support>UniStorm
 ![](https://i.imgur.com/IWdESYq.png)
 
 ## Step 3
-This should automatically setup everything to have UniStorm be URP compatible and add a new scene called URP Demo Scene (located under UniStorm Weather System>URP Support>Scene) so users can test it out. 
+This should automatically setup everything to have UniStorm be URP compatible and add a new scene called URP Demo Scene (located under UniStorm Weather System>URP Support>Scene) so users can test it out. This should also make all custom UniStorm systems (UniStorm systems in user's custom scenes) work with URP.
 
 ![](https://i.imgur.com/ObfIsCH.png)
