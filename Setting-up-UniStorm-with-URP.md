@@ -17,6 +17,12 @@ Find the UnityPackage located under UniStorm Weather System>URP Support>UniStorm
 
 ![](https://i.imgur.com/IWdESYq.png)
 
+Ensure that you then assign the newly created URP Asset to Graphic Scriptable Render Pipeline Settings. This can be found within Unity by going to Edit>Project Settings>Graphics. This should be the asset that does not have _Render within its name.
+
+![](https://i.imgur.com/y8pETmL.png)
+
+![](https://i.imgur.com/YazMF1A.png)
+
 ## Step 4
 This should automatically setup everything to have UniStorm be URP compatible and add a new scene called URP Demo Scene (located under UniStorm Weather System>URP Support>Scene) so users can test it out. This should also make all custom UniStorm systems (UniStorm systems in user's custom scenes) work with URP.
 
