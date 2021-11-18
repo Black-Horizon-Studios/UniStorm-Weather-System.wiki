@@ -1,9 +1,15 @@
 **(Coming Soon)** UniStorm now supports URP through an included UnityPackage file located under UniStorm Weather System>URP Support>UniStorm URP Support. 
 
-**Note: URP support will only work with version of Unity 2019.4 or greater.**
+**Note: Before importing, ensure your Unity version is 2019.4 or greater.**
 
 ## Step 1
 The first thing you should do is backup your projects. This is always recommended.
+
+## Step 2
+Before importing the UniStorm URP UnityPackage, you have to create your own Universal Render Pipeline Asset. If you have already created one, you can skip this step.
+
+To do this, right click within the Project tab and go to **Create>Rendering>Universal Render Pipeline>Pipeline Asset (Forward Renderer)**:
+![](https://i.imgur.com/pLoyquA.png)
 
 ## Step 2
 Find the UnityPackage located under UniStorm Weather System>URP Support>UniStorm URP Support and import it into your current project. This will update several scripts and shaders to be URP compatible as well as add some new scripts.
