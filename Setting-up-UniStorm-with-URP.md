@@ -1,6 +1,6 @@
 **(Coming Soon)** UniStorm now supports URP through an included UnityPackage file located under UniStorm Weather System>URP Support>UniStorm URP Support. 
 
-**Note: Before importing, ensure your Unity version is 2019.4 or greater.**
+**Note: Before proceeding, ensure your Unity version is 2019.4 or greater and that you have backed up your project.**
 
 ## Step 1
 The first thing you should do is backup your projects. This is always recommended.
