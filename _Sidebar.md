@@ -12,6 +12,7 @@
       * [Importing & Exporting Settings]
 
 ### Tutorials
+   * [Setting up UniStorm with URP]
    * [Setting up Proper Lighting]
    * [Setting up a Player with UniStorm]
    * [Adjusting a Gradient Color]
@@ -61,3 +62,4 @@
 [Weather Settings]: https://github.com/Black-Horizon-Studios/UniStorm-Weather-System/wiki/The-UniStorm-Editor#weather-management-tab
 [Celestial Settings]: https://github.com/Black-Horizon-Studios/UniStorm-Weather-System/wiki/The-UniStorm-Editor#celestial-settings-tab
 [Importing & Exporting Settings]: https://github.com/Black-Horizon-Studios/UniStorm-Weather-System/wiki/The-UniStorm-Editor#settings-tab
+[Setting up UniStorm with URP]: https://github.com/Black-Horizon-Studios/UniStorm-Weather-System/wiki/Setting-up-UniStorm-with-URP
