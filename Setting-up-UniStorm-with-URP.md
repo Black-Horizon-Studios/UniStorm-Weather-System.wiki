@@ -19,9 +19,11 @@ Ensure that you then assign the newly created URP Asset to Graphic Scriptable Re
 ![](https://i.imgur.com/YazMF1A.png)
 
 ## Step 3
-Find the UnityPackage located under UniStorm Weather System>URP Support>UniStorm URP Support and import it into your current project (You can import by double clicking the UniStorm URP Support UnityPackage file within Unity). If you do not see the UniStorm URP Support UnityPackage file, esnure that are have updated to UniStorm version 5.1.0 and that you are using Unity 2019.4.9 or higher.
+Find the UnityPackage located under UniStorm Weather System>URP Support>UniStorm URP Support and import it into your current project (You can import by double clicking the UniStorm URP Support UnityPackage file within Unity).
 
 This will update several scripts and shaders to be URP compatible, add some new scripts, and add certain image effects to your Pipeline Asset.
+
+If you do not see the UniStorm URP Support UnityPackage file, esnure that are have updated to UniStorm version 5.1.0 and that you are using Unity 2019.4.9 or higher.
 
 ![](https://i.imgur.com/IWdESYq.png)
 
