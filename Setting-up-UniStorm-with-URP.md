@@ -19,7 +19,7 @@ Ensure that you then assign the newly created URP Asset to Graphic Scriptable Re
 ![](https://i.imgur.com/YazMF1A.png)
 
 ## Step 3
-Find the UnityPackage located under UniStorm Weather System>URP Support>UniStorm URP Support and import it into your current project. This will update several scripts and shaders to be URP compatible as well as add some new scripts.
+Find the UnityPackage located under UniStorm Weather System>URP Support>UniStorm URP Support and import it into your current project (You can import by double clicking the UniStorm URP Support UnityPackage file within Unity). This will update several scripts and shaders to be URP compatible as well as add some new scripts.
 
 ![](https://i.imgur.com/IWdESYq.png)
 
