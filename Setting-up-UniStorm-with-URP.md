@@ -3,7 +3,7 @@
 **Note: Before proceeding, ensure your Unity version is 2019.4 or greater and that you have backed up your project.**
 
 ## Step 1
-The first thing you should do is backup your projects. This is always recommended.
+The first thing you should do is backup your projects. This is always recommended. Also, ensure that you are using Unity version is 2019.4 or greater.
 
 ## Step 2
 Before importing the UniStorm URP UnityPackage, you have to create your own Universal Render Pipeline Asset. If you have already created one, you can skip this step.
