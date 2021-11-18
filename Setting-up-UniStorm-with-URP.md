@@ -23,7 +23,7 @@ Find the UnityPackage located under UniStorm Weather System>URP Support>UniStorm
 
 This will update several scripts and shaders to be URP compatible, add some new scripts, and add certain image effects to your Pipeline Asset.
 
-If you do not see the UniStorm URP Support UnityPackage file, esnure that are have updated to UniStorm version 5.1.0 and that you are using Unity 2019.4.9 or higher.
+If you do not see the UniStorm URP Support UnityPackage file or folder, ensure that are have updated to UniStorm version 5.1.0 and that you are using Unity 2019.4.9 or higher.
 
 ![](https://i.imgur.com/IWdESYq.png)
 
