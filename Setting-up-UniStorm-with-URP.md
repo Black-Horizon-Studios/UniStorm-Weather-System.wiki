@@ -9,11 +9,13 @@ The first thing you should do is backup your projects. This is always recommende
 Before importing the UniStorm URP UnityPackage, you have to create your own Universal Render Pipeline Asset. If you have already created one, you can skip this step.
 
 To do this, right click within the Project tab and go to **Create>Rendering>Universal Render Pipeline>Pipeline Asset (Forward Renderer)**:
-![](https://i.imgur.com/pLoyquA.png)
+
+<img src="https://i.imgur.com/pLoyquA.png" width="65%">
 
 
-If you are using Unity 2021, creating a Pipeline asset is a little different with **Create>Rendering>URP Asset (with Universal Renderer)**
-<img src="https://i.imgur.com/QjY4R0s.png" width="50%">
+If you are using Unity 2021, creating a Pipeline asset is a little different with **Create>Rendering>URP Asset (with Universal Renderer)**:
+
+<img src="https://i.imgur.com/QjY4R0s.png" width="65%">
 
 Ensure that you then assign the newly created URP Asset to Graphic Scriptable Render Pipeline Settings. This can be found within Unity by going to Edit>Project Settings>Graphics. This should be the asset that does not have _Render within its name.
 
