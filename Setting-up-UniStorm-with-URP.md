@@ -34,6 +34,8 @@ This will update several scripts and shaders to be URP compatible, add some new 
 
 If you do not see the UniStorm URP Support UnityPackage file or folder, ensure that are have updated to UniStorm version 5.1.0 and that you are using Unity 2019.4.9 or higher.
 
+**Note: Due to a current bug (that's in the process of being fixed), when importing the URP Support UnityPackage, uncheck the UniStorm Weather System>Materials>_Celestial_ and UniStorm Weather System>Materials>_Clouds_ folders before pressing the Import button.**
+
 ![](https://i.imgur.com/IWdESYq.png)
 
 ## Step 4
