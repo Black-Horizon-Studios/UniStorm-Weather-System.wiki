@@ -23,7 +23,7 @@ Ensure that you then assign the newly created URP Asset to Graphic Scriptable Re
 
 ![](https://i.imgur.com/YazMF1A.png)
 
-Lastly, if you are using Unity 2021, ensure that you also set Intermediate Texture to Always.
+Lastly, if you are using Unity 2021, ensure that you also set Intermediate Texture to Always. This will allow the added Render Features to be visible.
 
 ![](https://i.imgur.com/7gPXNmh.png)
 
