@@ -23,6 +23,10 @@ Ensure that you then assign the newly created URP Asset to Graphic Scriptable Re
 
 ![](https://i.imgur.com/YazMF1A.png)
 
+Lastly, if you are using Unity 2021, ensure that you also set Intermediate Texture to Always.
+
+![](https://i.imgur.com/7gPXNmh.png)
+
 ## Step 3
 Find the UnityPackage located under UniStorm Weather System>URP Support>UniStorm URP Support and import it into your current project (You can import by double clicking the UniStorm URP Support UnityPackage file within Unity).
 
