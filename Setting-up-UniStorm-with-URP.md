@@ -13,7 +13,7 @@ To do this, right click within the Project tab and go to **Create>Rendering>Univ
 
 
 If you are using Unity 2021, creating a Pipeline asset is a little different with **Create>Rendering>URP Asset (with Universal Renderer)**
-![](https://i.imgur.com/QjY4R0s.png)
+<img src="https://i.imgur.com/QjY4R0s.png" width="50%">
 
 Ensure that you then assign the newly created URP Asset to Graphic Scriptable Render Pipeline Settings. This can be found within Unity by going to Edit>Project Settings>Graphics. This should be the asset that does not have _Render within its name.
 
