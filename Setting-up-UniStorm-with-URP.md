@@ -48,9 +48,10 @@ If you do not see the UniStorm URP Support UnityPackage file or folder, ensure t
 ## Step 5
 This should automatically setup everything to have UniStorm be URP compatible and add a new scene called URP Demo Scene (located under UniStorm Weather System>URP Support>Scene) so users can test it out. This should also make all custom UniStorm systems (UniStorm systems in user's custom scenes) work with URP. 
 
+![](https://i.imgur.com/ObfIsCH.png)
+
 NOTES: 
 * The previous scenes will not be fully URP compatible as they will be missing the terrain URP material. To fix this, simply apply the URP Terrain material to the terrain.
 * If your screen becomes black, reload the scene.
 * UniStorm's Global Weather shaders are not compatible with URP.
-
-![](https://i.imgur.com/ObfIsCH.png)
+* If your sun or clouds are not visible, ensure you are using the most recent version of UniStorm as this issue was addressed with the 5.1.**1** version of UniStorm.
