@@ -34,16 +34,15 @@ Lastly, if you are using Unity 2021, ensure that you also set Intermediate Textu
 
 ![](https://i.imgur.com/7gPXNmh.png)
 
+
 ## Step 4
+**IMPORTANT:** Ensure you are using the 5.2.0 version of UniStorm as it includes important bug fixes related to URP.
+
 Find the UnityPackage located under UniStorm Weather System>URP Support>UniStorm URP Support and import it into your current project (You can import by double clicking the UniStorm URP Support UnityPackage file within Unity).
 
 This will update several scripts and shaders to be URP compatible, add some new scripts, and add certain image effects to your Pipeline Asset.
 
 If you do not see the UniStorm URP Support UnityPackage file or folder, ensure that are have updated to UniStorm version 5.1.0 and that you are using Unity 2019.4.9 or higher.
-
-**Note: (Unity 2020.3 (LTS) and Unity 2021 Only) Due to a current bug (that's in the process of being fixed), when importing the URP Support UnityPackage, uncheck the UniStorm Weather System>Materials>_Celestial_ and UniStorm Weather System>Materials>_Clouds_ folders before pressing the Import button.**
-
-**If you have already imported the URP Support UnityPackage, you can reimport UniStorm from the Package Manager and only reimport the UniStorm Weather System>Materials>Celestial and UniStorm Weather System>Materials>Clouds folders.**
 
 ![](https://i.imgur.com/IWdESYq.png)
 
