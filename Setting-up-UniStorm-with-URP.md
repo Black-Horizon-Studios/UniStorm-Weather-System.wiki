@@ -5,7 +5,11 @@ With UniStorm 5.1.0, URP support has been added through an included UnityPackage
 ## Step 1
 The first thing you should do is backup your projects. This is always recommended. Also, ensure that you are using Unity version is 2019.4.9 or greater.
 
-## Step 2
+# Step 2
+Ensure that you have URP installed. This can be found through the Unity Package Manager which is located Windows>Package Manager within Unity. 
+![](https://i.imgur.com/a0wXSeR.png)
+
+## Step 3
 Before importing the UniStorm URP UnityPackage, you have to create your own Universal Render Pipeline Asset. If you have already created one, you can skip this step.
 
 To do this, right click within the Project tab and go to **Create>Rendering>Universal Render Pipeline>Pipeline Asset (Forward Renderer)**:
@@ -27,7 +31,7 @@ Lastly, if you are using Unity 2021, ensure that you also set Intermediate Textu
 
 ![](https://i.imgur.com/7gPXNmh.png)
 
-## Step 3
+## Step 4
 Find the UnityPackage located under UniStorm Weather System>URP Support>UniStorm URP Support and import it into your current project (You can import by double clicking the UniStorm URP Support UnityPackage file within Unity).
 
 This will update several scripts and shaders to be URP compatible, add some new scripts, and add certain image effects to your Pipeline Asset.
@@ -40,7 +44,7 @@ If you do not see the UniStorm URP Support UnityPackage file or folder, ensure t
 
 ![](https://i.imgur.com/IWdESYq.png)
 
-## Step 4
+## Step 5
 This should automatically setup everything to have UniStorm be URP compatible and add a new scene called URP Demo Scene (located under UniStorm Weather System>URP Support>Scene) so users can test it out. This should also make all custom UniStorm systems (UniStorm systems in user's custom scenes) work with URP.
 
 ![](https://i.imgur.com/ObfIsCH.png)
