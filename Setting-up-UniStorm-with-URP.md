@@ -7,6 +7,7 @@ The first thing you should do is backup your projects. This is always recommende
 
 # Step 2
 Ensure that you have URP installed. This can be found through the Unity Package Manager which is located Windows>Package Manager within Unity. 
+
 ![](https://i.imgur.com/a0wXSeR.png)
 
 ## Step 3
