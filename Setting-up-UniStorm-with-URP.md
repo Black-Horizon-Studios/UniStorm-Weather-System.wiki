@@ -63,10 +63,10 @@ If things are not working correctly for you, it can be related to certain versio
 
 Ensure your Universal Render Pipeline Asset have the following settings:
 
-# Unity 2019 versions
+### Unity 2019 versions
 ![](https://i.imgur.com/q7AYR17.png)
 
-# Unity 2021+ versions (Forward Render Only)
+### Unity 2021+ versions (Forward Render Only)
 ![](https://i.imgur.com/iaTUlHG.png)
 
 NOTES: 
