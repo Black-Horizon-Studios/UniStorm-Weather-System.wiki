@@ -61,7 +61,7 @@ You can now test the newly added URP located under UniStorm Weather System>URP S
 ## Step 8
 If things are not working correctly for you, it can be related to certain versions of Unity and their default settings on the Universal Render Pipeline Asset or Data. 
 
-Ensure your Universal Render Pipeline Asset or Data have the following settings:
+Ensure your Universal Render Pipeline Asset or Data have the following **highlighted** settings:
 
 ### Unity 2019 versions (Asset)
 ![](https://i.imgur.com/q7AYR17.png)
