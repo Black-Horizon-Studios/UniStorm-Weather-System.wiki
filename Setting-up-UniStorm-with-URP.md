@@ -73,4 +73,4 @@ NOTES:
 * The previous scenes will not be fully URP compatible as they will be missing the terrain URP material. To fix this, simply apply the URP Terrain material to the terrain.
 * If your screen becomes black, reload the scene.
 * UniStorm's Global Weather shaders are not compatible with URP.
-* If your sun or clouds are not visible after you have completed all steps, ensure you are using the most recent version of UniStorm as this issue was addressed with the 5.1.**1** version of UniStorm.
+* If your sun or clouds are not visible after you have completed all steps, ensure you are using the most recent version of UniStorm.
