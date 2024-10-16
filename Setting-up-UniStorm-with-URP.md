@@ -1,5 +1,7 @@
 **IMPORTANT:** Ensure you are using the 5.3.0 (or higher) version of UniStorm as it includes important bug fixes related to URP.
 
+**IMPORTANT:** The most recent 5.3.2 update, or higher, is required for Unity 2023 and Unity 6 compatibility. 
+
 **Note: Before proceeding, ensure your Unity version is 2019.4.9 or greater and that you have backed up your project.**
 
 ## Step 1
@@ -68,6 +70,10 @@ Ensure your Universal Render Pipeline Asset or Data have the following **highlig
 
 ### Unity 2021+ versions (Data) (Forward Render Only)
 ![](https://i.imgur.com/iaTUlHG.png)
+
+### IMPORTANT - Unity 2023+ and Unity 6 versions
+The most recent 5.3.2 update is required for Unity 2023 and Unity 6 compatibility. In order to use UniStorm Fog and Sun Shafts, you will need to enable Compatibility Mode (Render Graph Disabled). If you do not have this enabled, UniStorm will disable these features during runtime to avoid warning messages.
+![](https://i.imgur.com/nLewZce.png)
 
 NOTES: 
 * The previous scenes will not be fully URP compatible as they will be missing the terrain URP material. To fix this, simply apply the URP Terrain material to the terrain.
