@@ -72,7 +72,7 @@ Ensure your Universal Render Pipeline Asset or Data have the following **highlig
 ![](https://i.imgur.com/iaTUlHG.png)
 
 ### IMPORTANT - Unity 2023+ and Unity 6 versions
-The most recent 5.3.2 update is required for Unity 2023 and Unity 6 compatibility. In order to use UniStorm Fog and Sun Shafts, you will need to enable Compatibility Mode (Render Graph Disabled). If you do not have this enabled, UniStorm will disable these features during runtime to avoid warning messages.
+The most recent 5.3.2 update is required for Unity 2023 and Unity 6 compatibility. In order to use UniStorm Fog and Sun Shafts, you will need to enable Compatibility Mode (Render Graph Disabled). If you do not have this enabled, you will need to disable all UniStorm Render Features to avoid warning messages.
 ![](https://i.imgur.com/nLewZce.png)
 
 NOTES: 
