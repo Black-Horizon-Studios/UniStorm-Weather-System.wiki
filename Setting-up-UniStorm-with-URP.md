@@ -75,6 +75,13 @@ Ensure your Universal Render Pipeline Asset or Data have the following **highlig
 The most recent 5.3.2 update, or higher, is required for Unity 2023 and Unity 6 compatibility.  In order to use UniStorm Fog and Sun Shafts, you will need to enable Compatibility Mode (Render Graph Disabled). If you cannot not have this enabled, you will need to disable all UniStorm Render Features to avoid warning messages.
 ![](https://i.imgur.com/nLewZce.png)
 
+## Step 9
+If you are updating from version 5.3.2 or earlier, you will need to go to Window>UniStorm>Add URP Renderer Features. This will add the new UniStorm Clouds Renderer Feature to your Pipeline Asset. This was added with the 5.3.3 update. So, ensure you are using the newest version.
+
+## Step 10 (Optional)
+The 5.3.3 update improved lighting for sunsets and sunrises. In order to see these changes, you will need to adjust your Sun Attenuation Curve setting (from the UniStorm Editor, located under the Celestial>Sun Settings) so that the 6th point from the left has a value of 9.12 as shown below. This will allow the sunlight to show on the clouds until the sun has set below the horizon line.
+![](https://i.imgur.com/I0rhxca.png)
+
 NOTES: 
 * The previous scenes will not be fully URP compatible as they will be missing the terrain URP material. To fix this, simply apply the URP Terrain material to the terrain.
 * If your screen becomes black, reload the scene.
