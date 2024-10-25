@@ -84,7 +84,7 @@ The 5.3.3 update improved lighting for sunsets and sunrises. In order to see the
 
 NOTES: 
 * The previous scenes will not be fully URP compatible as they will be missing the terrain URP material. To fix this, simply apply the URP Terrain material to the terrain.
-* If your screen becomes black, reload the scene.
+* If your screen becomes black, ensure you are using the most recent version of UniStorm as this is a bug that has been fixed.
+* If you cannot see the UniStorm clouds, when using URP, ensure you are using the most recent version of UniStorm and that you see step 9.
 * UniStorm's Cloud Shadows are not currently compatible with URP.
 * UniStorm's Global Weather shaders are not compatible with URP.
-* If your sun or clouds are not visible after you have completed all steps, ensure you are using the most recent version of UniStorm.
