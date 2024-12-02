@@ -90,4 +90,4 @@ NOTES:
 * If you cannot see the UniStorm clouds, when using URP, ensure you are using the most recent version of UniStorm and that you see step 9.
 * UniStorm's Cloud Shadows are not currently compatible with URP.
 * UniStorm's Global Weather shaders are not compatible with URP.
-IMPORTANT FOR UNITY 6: There is currently a Unity bug with Unity 6 versions 6000.0.21f to 6000.0.23f that will sometimes give an error related to RenderTargetHandle being obsolete. If you encounter this error, updating to version 6000.0.28f1 or higher should resolve the error.
+* **IMPORTANT FOR UNITY 6:** There is currently a Unity bug with Unity 6 versions 6000.0.21f to 6000.0.23f that will sometimes give an error related to RenderTargetHandle being obsolete. If you encounter this error, updating to version 6000.0.28f1 or higher should resolve the error.
