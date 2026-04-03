@@ -2,12 +2,6 @@
 
 **IMPORTANT:** Ensure you are using the 5.4.0 (or higher) version of UniStorm as it includes important bug fixes related to URP.
 
-### IMPORTANT - Unity 2023 and Unity 6 Support (Render Graph)
-You will need the UniStorm v5.4.0 update or higher and import the UniStorm URP Support (Render Graph Support) UnityPackage. 
-
-### IMPORTANT - Unity 2023 and Unity 6 Support (Compatibility Mode)
-Enable Compatibility Mode and import the UniStorm URP Support (Compatibility Mode Support) package. Next, enable Compatibility Mode. Note: Unity has fully deprecated Compatibility Mode with Unity 6.3.
-
 **Note: Before proceeding, ensure your Unity version is 2019.4.9 or greater and that you have backed up your project.**
 
 ## Step 1
@@ -44,7 +38,13 @@ Lastly, if you are using Unity 2021, ensure that you also set Intermediate Textu
 
 
 ## Step 5
-**IMPORTANT:** Ensure you are using the 5.3.0 (or higher) version of UniStorm as it includes important bug fixes related to URP.
+**IMPORTANT:** Ensure you are using the 5.4.0 (or higher) version of UniStorm as it includes important bug fixes related to URP.
+
+### IMPORTANT - Unity 2023 and Unity 6 Support (Render Graph)
+You will need the UniStorm v5.4.0 update or higher and import the UniStorm URP Support (Render Graph Support) UnityPackage. 
+
+### IMPORTANT - Unity 2023 and Unity 6 Support (Compatibility Mode)
+Enable Compatibility Mode and import the UniStorm URP Support (Compatibility Mode Support) package. Next, enable Compatibility Mode. Note: Unity has fully deprecated Compatibility Mode with Unity 6.3.
 
 Find the UnityPackage located under UniStorm Weather System>URP Support>UniStorm URP Support and import it into your current project (You can import by double clicking the UniStorm URP Support UnityPackage file within Unity).
 
