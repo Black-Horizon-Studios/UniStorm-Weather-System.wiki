@@ -40,7 +40,7 @@ Lastly, if you are using Unity 2021, ensure that you also set Intermediate Textu
 ## Step 5
 **IMPORTANT:** Ensure you are using the 5.4.0 (or higher) version of UniStorm as it includes important bug fixes related to URP.
 
-### IMPORTANT - Unity 2023 and Unity 6 Support (Render Graph)
+### IMPORTANT - Unity 2023 and Unity 6 Support (Render Graph) RECOMMENDED
 You will need the UniStorm v5.4.0 update or higher and import the UniStorm URP Support (Render Graph Support) UnityPackage. 
 
 ### IMPORTANT - Unity 2023 and Unity 6 Support (Compatibility Mode)
