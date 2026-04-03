@@ -2,14 +2,11 @@
 
 **IMPORTANT:** Ensure you are using the 5.4.0 (or higher) version of UniStorm as it includes important bug fixes related to URP.
 
-**IMPORTANT Unity 6+:** Please update to UniStorm version 5.4.0 or higher for full Unity 6 support with Render Graph. Compatibility Mode is not longer needed with the most recent 5.4.0 update. If you have to use Compatibility Mode, you can import the UniStorm URP Support (Compatibility Mode Support), however, this version is not supported with Unity 6.3 or higher.
-
 ### IMPORTANT - Unity 2023 and Unity 6 Support (Render Graph)
 You will need the UniStorm v5.4.0 update or higher and import the UniStorm URP Support (Render Graph Support) UnityPackage. 
 
 ### IMPORTANT - Unity 2023 and Unity 6 Support (Compatibility Mode)
 Enable Compatibility Mode and import the UniStorm URP Support (Compatibility Mode Support) package. Next, enable Compatibility Mode. Note: Unity has fully deprecated Compatibility Mode with Unity 6.3.
-![](https://i.imgur.com/nLewZce.png)
 
 **Note: Before proceeding, ensure your Unity version is 2019.4.9 or greater and that you have backed up your project.**
 
