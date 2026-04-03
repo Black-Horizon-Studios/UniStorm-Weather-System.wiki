@@ -4,6 +4,13 @@
 
 **IMPORTANT Unity 6+:** Please update to UniStorm version 5.4.0 or higher for full Unity 6 support with Render Graph. Compatibility Mode is not longer needed with the most recent 5.4.0 update. If you have to use Compatibility Mode, you can import the UniStorm URP Support (Compatibility Mode Support), however, this version is not supported with Unity 6.3 or higher.
 
+### IMPORTANT - Unity 2023 and Unity 6 Support (Render Graph)
+You will need the UniStorm v5.4.0 update or higher and import the UniStorm URP Support (Render Graph Support) UnityPackage. 
+
+### IMPORTANT - Unity 2023 and Unity 6 Support (Compatibility Mode)
+Enable Compatibility Mode and import the UniStorm URP Support (Compatibility Mode Support) package. Next, enable Compatibility Mode. Note: Unity has fully deprecated Compatibility Mode with Unity 6.3.
+![](https://i.imgur.com/nLewZce.png)
+
 **Note: Before proceeding, ensure your Unity version is 2019.4.9 or greater and that you have backed up your project.**
 
 ## Step 1
@@ -72,13 +79,6 @@ Ensure your Universal Render Pipeline Asset or Data have the following **highlig
 
 ### Unity 2021+ versions (Data) (Forward Render Only)
 ![](https://i.imgur.com/iaTUlHG.png)
-
-### IMPORTANT - Unity 2023 and Unity 6 Support (Render Graph)
-You will need the UniStorm v5.4.0 update or higher and import the UniStorm URP Support (Render Graph Support) UnityPackage. 
-
-### IMPORTANT - Unity 2023 and Unity 6 Support (Compatibility Mode)
-Enable Compatibility Mode and import the UniStorm URP Support (Compatibility Mode Support) package. Next, enable Compatibility Mode. Note: Unity has fully deprecated Compatibility Mode with Unity 6.3.
-![](https://i.imgur.com/nLewZce.png)
 
 ## Step 9
 If you are updating from version 5.3.2 or earlier, you will need to go to Window>UniStorm>Add URP Renderer Features. This will add the new UniStorm Clouds Renderer Feature to your Pipeline Asset. This was added with the 5.3.3 update. So, ensure you are using the newest version.
