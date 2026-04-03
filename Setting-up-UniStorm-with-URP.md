@@ -46,7 +46,7 @@ You will need the UniStorm v5.4.0 update or higher and import the UniStorm URP S
 ### IMPORTANT - Unity 2023 and Unity 6 Support (Compatibility Mode)
 Enable Compatibility Mode and import the UniStorm URP Support (Compatibility Mode Support) package. Next, enable Compatibility Mode. Note: Unity has fully deprecated Compatibility Mode with Unity 6.3.
 
-Find the UnityPackage located under UniStorm Weather System>URP Support>UniStorm URP Support and import it into your current project (You can import by double clicking the UniStorm URP Support UnityPackage file within Unity).
+### Importing the Support Package - Find the UnityPackage located under UniStorm Weather System>URP Support>UniStorm URP Support and import it into your current project (You can import by double clicking the UniStorm URP Support UnityPackage file within Unity). Pick the one you need for your project.
 
 This will update several scripts and shaders to be URP compatible, add some new scripts, and add certain image effects to your Pipeline Asset.
 
