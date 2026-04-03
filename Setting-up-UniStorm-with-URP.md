@@ -41,10 +41,10 @@ Lastly, if you are using Unity 2021, ensure that you also set Intermediate Textu
 **IMPORTANT:** Ensure you are using the 5.4.0 (or higher) version of UniStorm as it includes important bug fixes related to URP.
 
 ### IMPORTANT - Unity 2023 and Unity 6 Support (Render Graph) RECOMMENDED
-You will need the UniStorm v5.4.0 update or higher and import the UniStorm URP Support (Render Graph Support) UnityPackage. 
+You will need the UniStorm v5.4.0 update or higher and import the UniStorm URP Support (Render Graph Support) UnityPackage. You can find the UnityPackage located under UniStorm Weather System>URP Support>UniStorm URP Support (Render Graph Support) and import it into your current project (You can import by double clicking the UniStorm URP Support UnityPackage file within Unity).
 
 ### IMPORTANT - Unity 2023 and Unity 6 Support (Compatibility Mode)
-Enable Compatibility Mode and import the UniStorm URP Support (Compatibility Mode Support) package. Next, enable Compatibility Mode. Note: Unity has fully deprecated Compatibility Mode with Unity 6.3.
+Enable Compatibility Mode and import the UniStorm URP Support (Compatibility Mode Support) package. You can find the UnityPackage located under UniStorm Weather System>URP Support>UniStorm URP Support (Compatibility Mode Support) and import it into your current project (You can import by double clicking the UniStorm URP Support UnityPackage file within Unity). Next, enable Compatibility Mode. Note: Unity has fully deprecated Compatibility Mode with Unity 6.3.
 
 This will update several scripts and shaders to be URP compatible, add some new scripts, and add certain image effects to your Pipeline Asset.
 
