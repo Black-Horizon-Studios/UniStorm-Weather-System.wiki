@@ -73,8 +73,11 @@ Ensure your Universal Render Pipeline Asset or Data have the following **highlig
 ### Unity 2021+ versions (Data) (Forward Render Only)
 ![](https://i.imgur.com/iaTUlHG.png)
 
-### IMPORTANT - Unity 2023 and Unity 6 Support
-With the UniStorm v5.4.0 update, users can choose whether they want to have URP support with Compatibility Mode enabled or with Render Graph Support (recommended). In order to use UniStorm with Compatibility Mode (Render Graph Disabled), you will need to do the following. Note: Unity has fully deprecated Compatibility Mode with Unity 6.3. If you are using Unit 6.3 or higher, you will need to import the UniStorm URP Support (Render Graph Support) package.
+### IMPORTANT - Unity 2023 and Unity 6 Support (Render Graph)
+You will need the UniStorm v5.4.0 update or higher and import the UniStorm URP Support (Render Graph Support) UnityPackage. 
+
+### IMPORTANT - Unity 2023 and Unity 6 Support (Compatibility Mode)
+Enable Compatibility Mode and import the UniStorm URP Support (Compatibility Mode Support) package. Next, enable Compatibility Mode. Note: Unity has fully deprecated Compatibility Mode with Unity 6.3.
 ![](https://i.imgur.com/nLewZce.png)
 
 ## Step 9
