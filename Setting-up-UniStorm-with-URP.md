@@ -2,7 +2,7 @@
 
 **IMPORTANT:** Ensure you are using the 5.3.0 (or higher) version of UniStorm as it includes important bug fixes related to URP.
 
-**IMPORTANT:** The most recent 5.3.2 update, or higher, is required for Unity 2023 and Unity 6 compatibility.
+**IMPORTANT Unity 6+:** Please update to UniStorm version 1.4.0 or higher for full Unity 6 support with Render Graph. Compatibility Mode is not longer needed with the most recent 14.0 update.
 
 **Note: Before proceeding, ensure your Unity version is 2019.4.9 or greater and that you have backed up your project.**
 
