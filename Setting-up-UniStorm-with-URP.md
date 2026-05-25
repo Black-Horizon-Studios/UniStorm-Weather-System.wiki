@@ -48,7 +48,7 @@ Enable Compatibility Mode and import the UniStorm URP Support (Compatibility Mod
 
 This will update several scripts and shaders to be URP compatible, add some new scripts, and add certain image effects to your Pipeline Asset.
 
-If you do not see the UniStorm URP Support UnityPackage file or folder, ensure that are have updated to UniStorm version 5.3.0 and that you are using Unity 2019.4.9 or higher.
+If you do not see the UniStorm URP Support UnityPackage files or folder, ensure that are have updated to UniStorm version 5.4.1 and that you are using Unity 2019.4.9 or higher.
 
 ![](https://i.imgur.com/XMaANfr.png)
 
