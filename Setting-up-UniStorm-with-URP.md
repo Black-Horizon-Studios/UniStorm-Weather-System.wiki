@@ -50,7 +50,7 @@ This will update several scripts and shaders to be URP compatible, add some new 
 
 If you do not see the UniStorm URP Support UnityPackage file or folder, ensure that are have updated to UniStorm version 5.3.0 and that you are using Unity 2019.4.9 or higher.
 
-![](https://imgur.com/a/NPNeb1q.png)
+![](https://imgur.com/a/U1UmYJq)
 
 ## Step 6
 Once everything has finished importing, and you have created and assigned a Universal Render Pipeline Asset, you can go to Window>UniStorm>Add URP Renderer Features. This should automatically add the needed Renderer Features to your Universal Render Pipeline Asset.
