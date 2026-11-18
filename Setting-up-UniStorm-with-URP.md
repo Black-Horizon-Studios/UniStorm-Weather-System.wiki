@@ -39,4 +39,4 @@ NOTES:
 * If your screen becomes black, ensure you are using the most recent version of UniStorm as this is a bug that has been fixed.
 * If you cannot see the UniStorm clouds, when using URP, ensure you have added UniStorm's Renderer Features using Window>UniStorm>Add URP Renderer Features
 * UniStorm's Global Weather shaders are not compatible with URP.
-* **IMPORTANT FOR UNITY 6:** There is currently a Unity bug with Unity 6 versions 6000.0.21f to 6000.0.23f that will sometimes give an error related to RenderTargetHandle being obsolete. If you encounter this error, updating to version 6000.0.28f1 or higher should resolve the error.
+* If you receive the following error after updating, you need to import the UniStorm URP Support UnityPackage: `AddNecessaryRendererFeatures.cs(52,32): error CS1061: 'UniStormSystem' does not contain a definition for 'urpForwardRendererData' and no accessible extension method 'urpForwardRendererData' accepting a first argument of type 'UniStormSystem' could be found (are you missing a using directive or an assembly reference?)`
