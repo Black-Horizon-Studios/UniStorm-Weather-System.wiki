@@ -1,4 +1,4 @@
-**IMPORTANT FOR UNITY 6:** There is currently a Unity bug with Unity 6 versions 6000.0.21f to 6000.0.23f that will sometimes give an error related to RenderTargetHandle being obsolete. If you encounter this error, updating to version 6000.0.28f1 or higher should resolve the error.
+**IMPORTANT FOR USERS UPDATING FROM A PREVIOUS VERSION** URP users who are updating need to import the 5.5.0 update from the Unity Package Manager **then** import the **UniStorm URP Support** UnityPackage (**not** the Render Graph or Compatibility Mode versions - these can be removed).
 
 **IMPORTANT:** Ensure you are using the 5.5.0 (or higher) version of UniStorm as it includes important bug fixes related to URP.
 
