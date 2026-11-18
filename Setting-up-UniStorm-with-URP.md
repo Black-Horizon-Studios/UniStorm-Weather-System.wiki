@@ -66,18 +66,9 @@ If things are not working correctly for you, it can be related to certain versio
 
 Ensure your Universal Render Pipeline Asset or Data have the following **highlighted** settings:
 
-### Unity 2019 versions (Asset)
-![](https://i.imgur.com/q7AYR17.png)
-
 ### Unity 2021+ versions (Data) (Forward Render Only)
 ![](https://i.imgur.com/iaTUlHG.png)
 
-## Step 9
-If you are updating from version 5.3.2 or earlier, you will need to go to Window>UniStorm>Add URP Renderer Features. This will add the new UniStorm Clouds Renderer Feature to your Pipeline Asset. This was added with the 5.3.3 update. So, ensure you are using the newest version.
-
-## Step 10 (Optional)
-The 5.3.3 update improved lighting for sunsets and sunrises. In order to see these changes, you will need to adjust your Sun Attenuation Curve setting (from the UniStorm Editor, located under the Celestial>Sun Settings) so that the 6th point from the left has a value of 9.12 as shown below. This will allow the sunlight to show on the clouds until the sun has set below the horizon line.
-![](https://i.imgur.com/I0rhxca.png)
 
 NOTES: 
 * The previous scenes will not be fully URP compatible as they will be missing the terrain URP material. To fix this, simply apply the URP Terrain material to the terrain.
