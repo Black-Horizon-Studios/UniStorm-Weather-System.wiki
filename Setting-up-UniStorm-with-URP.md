@@ -40,7 +40,6 @@ Lastly, if you are using Unity 2021, ensure that you also set Intermediate Textu
 ## Step 5
 **IMPORTANT:** Ensure you are using the 5.5.0 (or higher) version of UniStorm as it includes important bug fixes related to URP.
 
-### IMPORTANT
 You will need the UniStorm v5.5.0 update or higher and import the UniStorm URP Support UnityPackage. You can find the UnityPackage located under UniStorm Weather System>URP Support>UniStorm URP Support and import it into your current project (You can import by double clicking the UniStorm URP Support UnityPackage file within Unity).
 
 If you do not see the UniStorm URP Support UnityPackage files or folder, ensure that are have updated to the newest version of UniStorm and that you are using Unity 6.0 or higher.
