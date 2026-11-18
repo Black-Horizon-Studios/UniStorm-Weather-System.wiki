@@ -23,7 +23,7 @@ Once everything has finished importing, and you have created and assigned a Univ
 ![](https://i.imgur.com/LAOnqHa.png)
 
 ## Step 3
-You can now test the newly added URP located under UniStorm Weather System>URP Support>Scene.
+You can now test the newly added URP located under UniStorm Weather System>URP Support>Scene. All scenes the Scenes folder are also updated to be compatible with URP.
 
 ![](https://i.imgur.com/ObfIsCH.png)
 
