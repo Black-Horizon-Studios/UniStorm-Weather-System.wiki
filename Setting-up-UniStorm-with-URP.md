@@ -5,7 +5,7 @@
 **Note: Before proceeding, ensure your Unity version is 6.0 or greater and that you have backed up your project.**
 
 ## Step 1
-The first thing you should do is backup your projects. This is always recommended. Also, ensure that you are using Unity version is 2019.4.9 or greater.
+The first thing you should do is backup your projects. This is always recommended. Also, ensure that you are using Unity version is 6.0 or greater.
 
 # Step 2
 Ensure that you have URP installed. This can be found through the Unity Package Manager which is located Windows>Package Manager within Unity. 
