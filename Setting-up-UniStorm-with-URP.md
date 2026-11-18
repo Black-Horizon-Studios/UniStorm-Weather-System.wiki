@@ -61,14 +61,6 @@ You can now test the newly added URP located under UniStorm Weather System>URP S
 
 ![](https://i.imgur.com/ObfIsCH.png)
 
-## Step 8
-If things are not working correctly for you, it can be related to certain versions of Unity and their default settings on the Universal Render Pipeline Asset or Data. 
-
-Ensure your Universal Render Pipeline Asset or Data have the following **highlighted** settings:
-
-### Unity 2021+ versions (Data) (Forward Render Only)
-![](https://i.imgur.com/iaTUlHG.png)
-
 
 NOTES: 
 * The previous scenes will not be fully URP compatible as they will be missing the terrain URP material. To fix this, simply apply the URP Terrain material to the terrain.
