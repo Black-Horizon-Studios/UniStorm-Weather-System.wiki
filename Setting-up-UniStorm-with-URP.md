@@ -5,8 +5,6 @@ If you do not import the UniStorm URP Support package after updating, you will h
 
 `AddNecessaryRendererFeatures.cs(52,32): error CS1061: 'UniStormSystem' does not contain a definition for 'urpForwardRendererData' and no accessible extension method 'urpForwardRendererData' accepting a first argument of type 'UniStormSystem' could be found (are you missing a using directive or an assembly reference?)`
 
-**IMPORTANT:** Ensure you are using the 5.5.0 (or higher) version of UniStorm as it includes important bug fixes related to URP.
-
 **Note:** Before proceeding, ensure your Unity version is 6.0 or greater and that you have backed up your project.
 
 ## Step 1
