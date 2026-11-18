@@ -13,7 +13,7 @@ If you do not see the UniStorm URP Support UnityPackage files or folder, ensure 
 
 **Note:** UniStorm no longer supports Compatibility Mode as it has been deprecated by Unity.
 
-![](https://imgur.com/QEWr8Mj)
+![](https://imgur.com/QEWr8Mj.png)
 
 ## Step 2
 Once everything has finished importing, and you have created and assigned a Universal Render Pipeline Asset, you can go to Window>UniStorm>Add URP Renderer Features. This should automatically add the needed Renderer Features to your Universal Render Pipeline Asset.
