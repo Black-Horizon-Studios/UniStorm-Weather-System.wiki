@@ -11,7 +11,9 @@ Find the UnityPackage located under UniStorm Weather System>URP Support>UniStorm
 
 If you do not see the UniStorm URP Support UnityPackage files or folder, ensure that are have updated to the newest version of UniStorm and that you are using Unity 6.0 or higher.
 
-**Note:** UniStorm no longer supports Compatibility Mode as it has been deprecated by Unity.
+**Note:** UniStorm no longer supports Compatibility Mode as it has been deprecated by Unity. 
+
+**Warning: Do not use the UniStorm URP Support (Compatibility Mode Support) or UniStorm URP Support (Render Graph Support) UnityPackages. These are the old versions and are no longer used. Ensure you importing UniStorm URP Support**
 
 ![](https://imgur.com/QEWr8Mj.png)
 
