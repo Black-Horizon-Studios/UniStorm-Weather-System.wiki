@@ -1,7 +1,7 @@
 ## IMPORTANT FOR USERS UPDATING FROM A PREVIOUS VERSION 
 URP users who are updating from a previous version need to import the 5.5.0 update from the Unity Package Manager **then** import the **UniStorm URP Support** UnityPackage (**not** the Render Graph or Compatibility Mode versions - these can be removed). 
 
-If you do not import the UniStorm URP Support package after updating, you will receive the following error. This can be fixed by importing the **UniStorm URP Support** UnityPackage after updating.
+If you do not import the UniStorm URP Support package after updating, you will have the following error. This can be fixed by importing the **UniStorm URP Support** UnityPackage after updating.
 
 `AddNecessaryRendererFeatures.cs(52,32): error CS1061: 'UniStormSystem' does not contain a definition for 'urpForwardRendererData' and no accessible extension method 'urpForwardRendererData' accepting a first argument of type 'UniStormSystem' could be found (are you missing a using directive or an assembly reference?)`
 
