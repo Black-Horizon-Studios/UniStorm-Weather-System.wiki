@@ -4,39 +4,6 @@
 
 **Note: Before proceeding, ensure your Unity version is 6.0 or greater and that you have backed up your project.**
 
-## Step 1
-The first thing you should do is backup your projects. This is always recommended. Also, ensure that you are using Unity version is 6.0 or greater.
-
-# Step 2
-Ensure that you have URP installed. This can be found through the Unity Package Manager which is located Windows>Package Manager within Unity. 
-
-![](https://i.imgur.com/a0wXSeR.png)
-
-## Step 3
-Before importing the UniStorm URP UnityPackage, you have to create your own Universal Render Pipeline Asset. If you have already created one, you can skip this step.
-
-To do this, right click within the Project tab and go to **Create>Rendering>Universal Render Pipeline>Pipeline Asset (Forward Renderer)**:
-
-<img src="https://i.imgur.com/pLoyquA.png" width="65%">
-
-
-If you are using Unity 2021, creating a Pipeline asset is a little different with **Create>Rendering>URP Asset (with Universal Renderer)**:
-
-<img src="https://i.imgur.com/QjY4R0s.png" width="65%">
-
-## Step 4
-
-Ensure that you then assign the newly created URP Asset to Graphic Scriptable Render Pipeline Settings. This can be found within Unity by going to Edit>Project Settings>Graphics. This should be the asset that does not have _Render within its name.
-
-![](https://i.imgur.com/y8pETmL.png)
-
-![](https://i.imgur.com/YazMF1A.png)
-
-Lastly, if you are using Unity 2021, ensure that you also set Intermediate Texture to Always. This will allow the added Render Features to be visible.
-
-![](https://i.imgur.com/7gPXNmh.png)
-
-
 ## Step 5
 **IMPORTANT:** Ensure you are using the 5.5.0 (or higher) version of UniStorm as it includes important bug fixes related to URP.
 
