@@ -2,7 +2,7 @@
 
 **IMPORTANT:** Ensure you are using the 5.4.0 (or higher) version of UniStorm as it includes important bug fixes related to URP.
 
-**Note: Before proceeding, ensure your Unity version is 2019.4.9 or greater and that you have backed up your project.**
+**Note: Before proceeding, ensure your Unity version is 6.0 or greater and that you have backed up your project.**
 
 ## Step 1
 The first thing you should do is backup your projects. This is always recommended. Also, ensure that you are using Unity version is 2019.4.9 or greater.
