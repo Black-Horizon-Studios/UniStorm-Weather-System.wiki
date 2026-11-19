@@ -7,6 +7,8 @@ If you import the whole 5.5.0 update, you will have the following error. This ca
 
 **Note:** Before proceeding, ensure your Unity version is 6.0 or greater and that you have backed up your project.
 
+[![Watch the video](https://img.youtube.com/vi/sBOCZJqCLnI/hqdefault.jpg)](https://www.youtube.com/watch?v=sBOCZJqCLnI)
+
 ## Step 1
 **IMPORTANT:** Ensure you are using the 5.5.0 (or higher) version of UniStorm as it includes important bug fixes related to URP. If you haven't created your Pipeline Asset, see Unity's tutorial on how to do so here: [https://docs.unity3d.com/Packages/com.unity.render-pipelines.universal@7.1/manual/configuring-universalrp-for-use.html](https://docs.unity3d.com/Packages/com.unity.render-pipelines.universal@7.1/manual/configuring-universalrp-for-use.html)
 
