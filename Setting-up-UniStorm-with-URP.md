@@ -7,32 +7,10 @@ If you import the whole 5.5.0 update, you will have the following error. This ca
 
 **Note:** Before proceeding, ensure your Unity version is 6.0 or greater and that you have backed up your project.
 
+## Setting up UniStorm with URP
+Below is a tutorial video on how to setup UniStorm with URP
 [![Watch the video](https://img.youtube.com/vi/sBOCZJqCLnI/hqdefault.jpg)](https://www.youtube.com/watch?v=sBOCZJqCLnI)
 
-## Step 1
-**IMPORTANT:** Ensure you are using the 5.5.0 (or higher) version of UniStorm as it includes important bug fixes related to URP. If you haven't created your Pipeline Asset, see Unity's tutorial on how to do so here: [https://docs.unity3d.com/Packages/com.unity.render-pipelines.universal@7.1/manual/configuring-universalrp-for-use.html](https://docs.unity3d.com/Packages/com.unity.render-pipelines.universal@7.1/manual/configuring-universalrp-for-use.html)
-
-Find the UnityPackage located under UniStorm Weather System>URP Support>UniStorm URP Support and import it into your current project (You can import by double clicking the UniStorm URP Support UnityPackage file within Unity).
-
-If you do not see the UniStorm URP Support UnityPackage files or folder, ensure that are have updated to the newest version of UniStorm and that you are using Unity 6.0 or higher.
-
-**Note:** UniStorm no longer supports Compatibility Mode as it has been deprecated by Unity. 
-
-**Warning:** Do not use the UniStorm URP Support (Compatibility Mode Support) or UniStorm URP Support (Render Graph Support) UnityPackages. These are the old versions and are no longer used (and you can delete them). Ensure you importing UniStorm URP Support.
-
-![](https://imgur.com/QEWr8Mj.png)
-
-## Step 2
-Once everything has finished importing, and you have created and assigned a Universal Render Pipeline Asset, you can go to Window>UniStorm>Add URP Renderer Features. This should automatically add the needed Renderer Features to your Universal Render Pipeline Asset.
-
-![](https://i.imgur.com/qnxTC6t.png)
-
-![](https://i.imgur.com/LAOnqHa.png)
-
-## Step 3
-You can now test the newly added URP located under UniStorm Weather System>URP Support>Scene. All scenes the Scenes folder are also updated to be compatible with URP.
-
-![](https://i.imgur.com/ObfIsCH.png)
 
 
 NOTES: 
